@@ -18,288 +18,249 @@
 
    ================================================== */
 
-
 /* ==================================================
    1. ROOT VARIABLES
    ================================================== */
 
 :root {
+  --primary: #f7df1e;
+  --primary-dark: #e7c800;
 
-    --primary: #f7df1e;
-    --primary-dark: #e7c800;
+  --accent: #6366f1;
+  --accent-light: #7c7ff5;
 
-    --accent: #6366f1;
-    --accent-light: #7c7ff5;
+  --success: #10b981;
+  --danger: #ef4444;
 
-    --success: #10b981;
-    --danger: #ef4444;
+  --dark: #0f172a;
+  --dark-secondary: #1e293b;
 
-    --dark: #0f172a;
-    --dark-secondary: #1e293b;
+  /* Theme-neutral tokens */
+  --light: #ffffff;
+  --light-secondary: #f8fafc;
 
-    /* Theme-neutral tokens */
-    --light: #ffffff;
-    --light-secondary: #f8fafc;
+  /* Text tokens (default = DARK THEME) */
+  --text: #f8fafc;
+  --text-light: #cbd5e1;
+  --text-muted: rgba(203, 213, 225, 0.85);
 
-    /* Text tokens (default = DARK THEME) */
-    --text: #f8fafc;
-    --text-light: #cbd5e1;
-    --text-muted: rgba(203, 213, 225, 0.85);
+  /* Surface + borders (default = DARK THEME) */
+  --border: rgba(255, 255, 255, 0.14);
+  --surface-1: rgba(255, 255, 255, 0.08);
+  --surface-2: rgba(255, 255, 255, 0.05);
 
-    /* Surface + borders (default = DARK THEME) */
-    --border: rgba(255,255,255,0.14);
-    --surface-1: rgba(255,255,255,0.08);
-    --surface-2: rgba(255,255,255,0.05);
+  --nav-bg: rgba(2, 6, 23, 0.72);
+  --nav-border: rgba(255, 255, 255, 0.08);
 
-    --nav-bg: rgba(2, 6, 23, 0.72);
-    --nav-border: rgba(255,255,255,0.08);
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.08);
 
-    --shadow-sm:
-        0 4px 12px rgba(0,0,0,0.08);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.12);
 
-    --shadow-md:
-        0 10px 30px rgba(0,0,0,0.12);
+  --shadow-lg: 0 25px 50px rgba(0, 0, 0, 0.18);
 
-    --shadow-lg:
-        0 25px 50px rgba(0,0,0,0.18);
+  --glass-bg: rgba(15, 23, 42, 0.45);
+  --glass-border: rgba(255, 255, 255, 0.1);
 
-    --glass-bg: rgba(15,23,42,0.45);
-    --glass-border: rgba(255,255,255,0.10);
+  --input-bg: rgba(255, 255, 255, 0.06);
+  --input-border: rgba(255, 255, 255, 0.14);
 
-    --input-bg: rgba(255,255,255,0.06);
-    --input-border: rgba(255,255,255,0.14);
+  --code-bg: rgba(0, 0, 0, 0.45);
+  --code-border: rgba(255, 255, 255, 0.1);
+  --code-text: #f8fafc;
 
-    --code-bg: rgba(0,0,0,0.45);
-    --code-border: rgba(255,255,255,0.10);
-    --code-text: #f8fafc;
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
 
-    --radius-sm: 12px;
-    --radius-md: 20px;
-    --radius-lg: 28px;
+  --transition: all 0.35s ease;
 
-    --transition:
-        all 0.35s ease;
+  /* Give the layout some breathing room on large screens */
+  --container: min(1040px, 82%);
 
-    /* Give the layout some breathing room on large screens */
-    --container:
-        min(1040px, 82%);
+  --section-space: clamp(4rem, 8vw, 8rem);
 
-    --section-space:
-        clamp(4rem, 8vw, 8rem);
+  --gradient-main: linear-gradient(135deg, #020617, #0b1220, #111827);
 
-    --gradient-main:
-        linear-gradient(
-            135deg,
-            #020617,
-            #0b1220,
-            #111827
-        );
+  --gradient-accent: linear-gradient(135deg, #6366f1, #8b5cf6);
 
-    --gradient-accent:
-        linear-gradient(
-            135deg,
-            #6366f1,
-            #8b5cf6
-        );
+  --gradient-yellow: linear-gradient(135deg, #f7df1e, #ffd700);
 
-    --gradient-yellow:
-        linear-gradient(
-            135deg,
-            #f7df1e,
-            #ffd700
-        );
-
-    /* Default to dark mode across the site */
-    color-scheme: dark;
+  /* Default to dark mode across the site */
+  color-scheme: dark;
 }
-
 
 /* ==================================================
    2. LIGHT THEME VARIABLES (DARK IS DEFAULT)
    ================================================== */
 
 :root[data-theme="light"] {
-    color-scheme: light;
+  color-scheme: light;
 
-    --text: #0f172a;
-    --text-light: #334155;
-    --text-muted: rgba(51, 65, 85, 0.92);
+  --text: #0f172a;
+  --text-light: #334155;
+  --text-muted: rgba(51, 65, 85, 0.92);
 
-    --border: rgba(15,23,42,0.12);
-    --surface-1: rgba(15,23,42,0.04);
-    --surface-2: rgba(15,23,42,0.03);
+  --border: rgba(15, 23, 42, 0.12);
+  --surface-1: rgba(15, 23, 42, 0.04);
+  --surface-2: rgba(15, 23, 42, 0.03);
 
-    --nav-bg: rgba(248, 250, 252, 0.85);
-    --nav-border: rgba(15,23,42,0.10);
+  --nav-bg: rgba(248, 250, 252, 0.85);
+  --nav-border: rgba(15, 23, 42, 0.1);
 
-    --glass-bg: rgba(255,255,255,0.70);
-    --glass-border: rgba(15,23,42,0.10);
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(15, 23, 42, 0.1);
 
-    --input-bg: rgba(255,255,255,0.90);
-    --input-border: rgba(15,23,42,0.14);
+  --input-bg: rgba(255, 255, 255, 0.9);
+  --input-border: rgba(15, 23, 42, 0.14);
 
-    /* Keep code blocks readable (dark) even in light theme */
-    --code-bg: rgba(2,6,23,0.92);
-    --code-border: rgba(2,6,23,0.45);
-    --code-text: #f8fafc;
+  /* Keep code blocks readable (dark) even in light theme */
+  --code-bg: rgba(2, 6, 23, 0.92);
+  --code-border: rgba(2, 6, 23, 0.45);
+  --code-text: #f8fafc;
 
-    --gradient-main:
-        linear-gradient(
-            135deg,
-            #f8fafc,
-            #e2e8f0,
-            #eef2ff
-        );
+  --gradient-main: linear-gradient(135deg, #f8fafc, #e2e8f0, #eef2ff);
 }
-
 
 /* ==================================================
    3. RESET
    ================================================== */
 
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 html {
-
-    scroll-behavior: smooth;
-    overflow-x: hidden;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
+  font-family:
+    Inter,
+    Segoe UI,
+    Roboto,
+    sans-serif;
 
-    font-family:
-        Inter,
-        Segoe UI,
-        Roboto,
-        sans-serif;
+  /* Keep background consistent while scrolling (avoid gradient stretching) */
+  background: var(--gradient-main);
+  background-attachment: fixed;
+  background-size: cover;
+  background-repeat: no-repeat;
 
-    /* Keep background consistent while scrolling (avoid gradient stretching) */
-    background: var(--gradient-main);
-    background-attachment: fixed;
-    background-size: cover;
-    background-repeat: no-repeat;
+  color: var(--text);
 
-    color: var(--text);
+  min-height: 100vh;
 
-    min-height: 100vh;
+  overflow-x: hidden;
 
-    overflow-x: hidden;
+  transition: var(--transition);
 
-    transition: var(--transition);
-
-    line-height: 1.7;
+  line-height: 1.7;
 }
 
 button,
 input,
 select,
 textarea {
-    font: inherit;
+  font: inherit;
 }
 
 /* Final Quiz: show the rectangle and use a 2-column hero layout */
 body.page-final-quiz .topic-hero {
-    grid-template-columns: 1.1fr 0.9fr;
+  grid-template-columns: 1.1fr 0.9fr;
 }
 
 body.page-final-quiz .topic-illustration {
-    display: flex;
+  display: flex;
 }
 
 /* On smaller screens, reduce side margins so content doesn't feel cramped */
 @media (max-width: 900px) {
-    :root {
-        --container: 92%;
-    }
+  :root {
+    --container: 92%;
+  }
 }
 
 @media (max-width: 480px) {
-    :root {
-        --container: 95%;
-    }
+  :root {
+    --container: 95%;
+  }
 }
 
 /* Accessible focus styles */
 :focus-visible {
-    outline: 3px solid var(--primary);
-    outline-offset: 3px;
+  outline: 3px solid var(--primary);
+  outline-offset: 3px;
 }
 
 @media (prefers-reduced-motion: reduce) {
-    *,
-    *::before,
-    *::after {
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-        scroll-behavior: auto !important;
-    }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
-
 
 /* ==================================================
    CUSTOM SCROLLBAR
    ================================================== */
 
 ::-webkit-scrollbar {
-    width: 12px;
+  width: 12px;
 }
 
 ::-webkit-scrollbar-track {
-    background: rgba(2, 6, 23, 0.65);
+  background: rgba(2, 6, 23, 0.65);
 }
 
 ::-webkit-scrollbar-thumb {
-    background: rgba(15, 23, 42, 0.85);
-    border: 1px solid rgba(255, 255, 255, 0.10);
-    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.04);
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.04);
 
-    border-radius: 999px;
+  border-radius: 999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-    background: rgba(30, 41, 59, 0.9);
+  background: rgba(30, 41, 59, 0.9);
 }
 
 /* Firefox */
 html {
-    scrollbar-width: thin;
-    scrollbar-color: rgba(30, 41, 59, 0.9) rgba(2, 6, 23, 0.65);
+  scrollbar-width: thin;
+  scrollbar-color: rgba(30, 41, 59, 0.9) rgba(2, 6, 23, 0.65);
 }
-
 
 /* ==================================================
    IMAGES
    ================================================== */
 
 img {
-    max-width: 100%;
-    display: block;
+  max-width: 100%;
+  display: block;
 }
-
 
 /* ==================================================
    LINKS
    ================================================== */
 
 a {
-    text-decoration: none;
-    color: inherit;
+  text-decoration: none;
+  color: inherit;
 }
-
 
 /* ==================================================
    LISTS
    ================================================== */
 
 ul {
-    list-style: none;
+  list-style: none;
 }
-
 
 /* ==================================================
    4. TYPOGRAPHY
@@ -309,691 +270,579 @@ h1,
 h2,
 h3,
 h4 {
+  line-height: 1.1;
 
-    line-height: 1.1;
-
-    color: var(--text);
+  color: var(--text);
 }
 
 h1 {
+  font-size: clamp(3rem, 8vw, 6rem);
 
-    font-size:
-        clamp(3rem, 8vw, 6rem);
-
-    font-weight: 800;
+  font-weight: 800;
 }
 
 h2 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
 
-    font-size:
-        clamp(2rem, 5vw, 3.5rem);
-
-    font-weight: 700;
+  font-weight: 700;
 }
 
 h3 {
+  font-size: clamp(1.25rem, 3vw, 1.8rem);
 
-    font-size:
-        clamp(1.25rem, 3vw, 1.8rem);
-
-    font-weight: 600;
+  font-weight: 600;
 }
 
 p {
+  font-size: clamp(1rem, 1.4vw, 1.1rem);
 
-    font-size:
-        clamp(1rem, 1.4vw, 1.1rem);
-
-    color: var(--text-muted);
+  color: var(--text-muted);
 }
-
 
 /* ==================================================
    TEXT UTILITIES
    ================================================== */
 
 .highlight {
+  background: var(--gradient-yellow);
 
-    background:
-        var(--gradient-yellow);
+  -webkit-background-clip: text;
+  background-clip: text;
 
-    -webkit-background-clip: text;
-    background-clip: text;
-
-    color: transparent;
+  color: transparent;
 }
 
 .text-center {
-    text-align: center;
+  text-align: center;
 }
-
 
 /* ==================================================
    5. LAYOUT UTILITIES
    ================================================== */
 
 .section {
+  padding: var(--section-space) 0;
 
-    padding:
-        var(--section-space) 0;
-
-    /* Constrain section content so topic pages don't stretch edge-to-edge */
-    width: var(--container);
-    margin-inline: auto;
+  /* Constrain section content so topic pages don't stretch edge-to-edge */
+  width: var(--container);
+  margin-inline: auto;
 }
 
 .container {
-
-    width: var(--container);
-    margin-inline: auto;
+  width: var(--container);
+  margin-inline: auto;
 }
 
 .section-title {
+  text-align: center;
 
-    text-align: center;
+  max-width: 700px;
 
-    max-width: 700px;
-
-    margin: 0 auto 4rem;
+  margin: 0 auto 4rem;
 }
 
 .section-title p {
-
-    margin-top: 1rem;
+  margin-top: 1rem;
 }
-
 
 /* ==================================================
    6. ANIMATED BLOBS
    ================================================== */
 
 .blob {
+  position: fixed;
 
-    position: fixed;
+  border-radius: 50%;
 
-    border-radius: 50%;
+  filter: blur(70px);
 
-    filter: blur(70px);
+  opacity: 0.25;
 
-    opacity: 0.25;
+  z-index: -1;
 
-    z-index: -1;
-
-    animation:
-        blobFloat 18s infinite ease-in-out;
+  animation: blobFloat 18s infinite ease-in-out;
 }
 
 .blob-1 {
+  width: 400px;
+  height: 400px;
 
-    width: 400px;
-    height: 400px;
+  background: #6366f1;
 
-    background: #6366f1;
-
-    top: -120px;
-    left: -100px;
+  top: -120px;
+  left: -100px;
 }
 
 .blob-2 {
+  width: 350px;
+  height: 350px;
 
-    width: 350px;
-    height: 350px;
+  background: #f7df1e;
 
-    background: #f7df1e;
+  top: 40%;
+  right: -120px;
 
-    top: 40%;
-    right: -120px;
-
-    animation-delay: 5s;
+  animation-delay: 5s;
 }
 
 .blob-3 {
+  width: 300px;
+  height: 300px;
 
-    width: 300px;
-    height: 300px;
+  background: #8b5cf6;
 
-    background: #8b5cf6;
+  bottom: -100px;
+  left: 40%;
 
-    bottom: -100px;
-    left: 40%;
-
-    animation-delay: 8s;
+  animation-delay: 8s;
 }
-
 
 /* ==================================================
    7. NAVBAR
    ================================================== */
 
 .navbar {
+  position: sticky;
+  top: 0;
 
-    position: sticky;
-    top: 0;
+  width: 100%;
 
-    width: 100%;
+  display: flex;
 
-    display: flex;
+  align-items: center;
+  justify-content: space-between;
 
-    align-items: center;
-    justify-content: space-between;
+  padding: 1rem clamp(1rem, 4vw, 3rem);
 
-    padding: 1rem clamp(1rem, 4vw, 3rem);
+  backdrop-filter: blur(20px);
 
-    backdrop-filter: blur(20px);
+  background: var(--nav-bg);
 
-    background: var(--nav-bg);
+  border-bottom: 1px solid var(--nav-border);
 
-    border-bottom: 1px solid var(--nav-border);
-
-    z-index: 999;
+  z-index: 999;
 }
 
 .logo {
+  font-size: 1.3rem;
+  font-weight: 800;
 
-    font-size: 1.3rem;
-    font-weight: 800;
+  color: var(--text);
 
-    color: var(--text);
-
-    display: flex;
-    align-items: center;
-    gap: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 
 .nav-links {
+  display: flex;
+  gap: 1.2rem;
 
-    display: flex;
-    gap: 1.2rem;
-
-    align-items: center;
+  align-items: center;
 }
 
 .nav-links a {
+  color: var(--text);
 
-    color: var(--text);
+  font-weight: 500;
 
-    font-weight: 500;
+  transition: var(--transition);
 
-    transition: var(--transition);
-
-    position: relative;
+  position: relative;
 }
 
 .nav-links a:hover {
-
-    color: var(--primary);
+  color: var(--primary);
 }
 
 .nav-links a.active {
-
-    color: var(--primary);
+  color: var(--primary);
 }
 
 .nav-links a::after {
+  content: "";
 
-    content: "";
+  position: absolute;
 
-    position: absolute;
+  width: 0;
+  height: 2px;
 
-    width: 0;
-    height: 2px;
+  background: var(--primary);
 
-    background: var(--primary);
+  bottom: -4px;
+  left: 0;
 
-    bottom: -4px;
-    left: 0;
-
-    transition: var(--transition);
+  transition: var(--transition);
 }
 
 .nav-links a:hover::after {
-
-    width: 100%;
+  width: 100%;
 }
 
 .nav-actions {
-
-    display: flex;
-    align-items: center;
-    gap: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
 }
 
 .progress-mini {
+  padding: 0.6rem 1rem;
 
-    padding: 0.6rem 1rem;
+  border-radius: 999px;
 
-    border-radius: 999px;
+  background: var(--surface-1);
 
-    background: var(--surface-1);
+  color: var(--text);
 
-    color: var(--text);
-
-    font-weight: 600;
+  font-weight: 600;
 }
 
 /* Topic pages use a simple <span id="navProgress"> */
 #navProgress {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 0.6rem 1rem;
-    border-radius: 999px;
-    background: var(--surface-1);
-    color: var(--text);
-    font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.6rem 1rem;
+  border-radius: 999px;
+  background: var(--surface-1);
+  color: var(--text);
+  font-weight: 700;
 }
-
 
 /* ==================================================
    THEME BUTTON
    ================================================== */
 
 .theme-btn {
+  border: none;
 
-    border: none;
+  cursor: pointer;
 
-    cursor: pointer;
+  width: 45px;
+  height: 45px;
 
-    width: 45px;
-    height: 45px;
+  border-radius: 50%;
 
-    border-radius: 50%;
+  background: var(--gradient-yellow);
 
-    background:
-        var(--gradient-yellow);
+  font-size: 1rem;
 
-    font-size: 1rem;
-
-    transition: var(--transition);
+  transition: var(--transition);
 }
 
 .theme-btn:hover {
+  transform: translateY(-3px) scale(1.05);
 
-    transform:
-        translateY(-3px)
-        scale(1.05);
-
-    box-shadow:
-        0 10px 25px rgba(247,223,30,0.35);
+  box-shadow: 0 10px 25px rgba(247, 223, 30, 0.35);
 }
-
 
 /* ==================================================
    8. BUTTONS
    ================================================== */
 
 .btn {
+  display: inline-flex;
 
-    display: inline-flex;
+  align-items: center;
+  justify-content: center;
 
-    align-items: center;
-    justify-content: center;
+  padding: 0.95rem 1.7rem;
 
-    padding:
-        0.95rem 1.7rem;
+  border-radius: 999px;
 
-    border-radius: 999px;
+  font-weight: 600;
 
-    font-weight: 600;
+  transition: var(--transition);
 
-    transition: var(--transition);
-
-    cursor: pointer;
+  cursor: pointer;
 }
 
 .primary-btn,
 .btn-primary {
+  background: var(--gradient-yellow);
 
-    background:
-        var(--gradient-yellow);
-
-    color: #000;
+  color: #000;
 }
 
 .primary-btn:hover,
 .btn-primary:hover {
+  transform: translateY(-4px);
 
-    transform:
-        translateY(-4px);
-
-    box-shadow:
-        0 18px 40px rgba(247,223,30,0.35);
+  box-shadow: 0 18px 40px rgba(247, 223, 30, 0.35);
 }
 
 .secondary-btn,
 .btn-secondary {
+  border: 1px solid var(--border);
 
-    border:
-        1px solid var(--border);
+  color: var(--text);
 
-    color: var(--text);
-
-    backdrop-filter: blur(10px);
-    background: var(--surface-2);
+  backdrop-filter: blur(10px);
+  background: var(--surface-2);
 }
 
 .secondary-btn:hover,
 .btn-secondary:hover {
+  background: var(--surface-1);
 
-    background:
-        var(--surface-1);
-
-    transform:
-        translateY(-4px);
+  transform: translateY(-4px);
 }
-
 
 /* ==================================================
    9. HERO SECTION
    ================================================== */
 
 .hero {
+  min-height: 90vh;
 
-    min-height: 90vh;
+  width: var(--container);
 
-    width: var(--container);
+  margin-inline: auto;
 
-    margin-inline: auto;
+  display: grid;
 
-    display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
 
-    grid-template-columns:
-        1.2fr 0.8fr;
+  align-items: center;
 
-    align-items: center;
-
-    gap: 4rem;
+  gap: 4rem;
 }
 
 .hero-content {
+  display: flex;
 
-    display: flex;
+  flex-direction: column;
 
-    flex-direction: column;
-
-    gap: 1.5rem;
+  gap: 1.5rem;
 }
 
 .hero-badge {
+  width: fit-content;
 
-    width: fit-content;
+  padding: 0.7rem 1.2rem;
 
-    padding:
-        0.7rem 1.2rem;
+  border-radius: 999px;
 
-    border-radius: 999px;
+  color: var(--text);
 
-    color: var(--text);
+  background: var(--surface-1);
 
-    background: var(--surface-1);
+  border: 1px solid var(--border);
 
-    border: 1px solid var(--border);
-
-    backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
 }
 
 .hero-buttons {
+  display: flex;
 
-    display: flex;
+  flex-wrap: wrap;
 
-    flex-wrap: wrap;
+  gap: 1rem;
 
-    gap: 1rem;
-
-    margin-top: 1rem;
+  margin-top: 1rem;
 }
 
 .hero-card {
+  padding: 2rem;
 
-    padding: 2rem;
+  border-radius: var(--radius-lg);
 
-    border-radius: var(--radius-lg);
-
-    animation:
-        floatCard 6s ease-in-out infinite;
+  animation: floatCard 6s ease-in-out infinite;
 }
 
 .journey-list {
+  margin-top: 1.5rem;
 
-    margin-top: 1.5rem;
+  display: grid;
 
-    display: grid;
-
-    gap: 1rem;
+  gap: 1rem;
 }
 
 .journey-item {
+  padding: 1rem;
 
-    padding: 1rem;
+  border-radius: 14px;
 
-    border-radius: 14px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
 
-    background: var(--surface-2);
-    border: 1px solid var(--border);
-
-    color: var(--text);
+  color: var(--text);
 }
-
 
 /* ==================================================
    10. GLASSMORPHISM SYSTEM
    ================================================== */
 
 .glass {
+  background: var(--glass-bg);
 
-    background:
-        var(--glass-bg);
+  border: 1px solid var(--glass-border);
 
-    border:
-        1px solid var(--glass-border);
+  backdrop-filter: blur(16px);
 
-    backdrop-filter:
-        blur(16px);
+  -webkit-backdrop-filter: blur(16px);
 
-    -webkit-backdrop-filter:
-        blur(16px);
-
-    box-shadow:
-        var(--shadow-md);
+  box-shadow: var(--shadow-md);
 }
-
 
 /* ==================================================
    11. CARD FOUNDATIONS
    ================================================== */
 
 .card {
+  padding: 2rem;
 
-    padding: 2rem;
+  border-radius: var(--radius-md);
 
-    border-radius: var(--radius-md);
-
-    transition: var(--transition);
+  transition: var(--transition);
 }
 
 .card:hover {
+  transform: translateY(-8px);
 
-    transform:
-        translateY(-8px);
-
-    box-shadow:
-        var(--shadow-lg);
+  box-shadow: var(--shadow-lg);
 }
-
 
 /* ==================================================
    12. COMMON ANIMATIONS
    ================================================== */
 
 .fade-in {
-
-    animation:
-        fadeIn 1s ease;
+  animation: fadeIn 1s ease;
 }
 
 .slide-up {
-
-    animation:
-        slideUp 1s ease;
+  animation: slideUp 1s ease;
 }
-
 
 /* ==================================================
    KEYFRAMES
    ================================================== */
 
 @keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
 
-    from {
-        opacity: 0;
-    }
-
-    to {
-        opacity: 1;
-    }
+  to {
+    opacity: 1;
+  }
 }
 
 @keyframes slideUp {
+  from {
+    opacity: 0;
 
-    from {
+    transform: translateY(50px);
+  }
 
-        opacity: 0;
+  to {
+    opacity: 1;
 
-        transform:
-            translateY(50px);
-    }
-
-    to {
-
-        opacity: 1;
-
-        transform:
-            translateY(0);
-    }
+    transform: translateY(0);
+  }
 }
 
 @keyframes floatCard {
+  0% {
+    transform: translateY(0px);
+  }
 
-    0% {
-        transform:
-            translateY(0px);
-    }
+  50% {
+    transform: translateY(-15px);
+  }
 
-    50% {
-        transform:
-            translateY(-15px);
-    }
-
-    100% {
-        transform:
-            translateY(0px);
-    }
+  100% {
+    transform: translateY(0px);
+  }
 }
 
 @keyframes blobFloat {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
 
-    0% {
+  25% {
+    transform: translate(60px, -40px) scale(1.08);
+  }
 
-        transform:
-            translate(0,0)
-            scale(1);
-    }
+  50% {
+    transform: translate(-30px, 50px) scale(0.95);
+  }
 
-    25% {
+  75% {
+    transform: translate(40px, 30px) scale(1.05);
+  }
 
-        transform:
-            translate(60px,-40px)
-            scale(1.08);
-    }
-
-    50% {
-
-        transform:
-            translate(-30px,50px)
-            scale(0.95);
-    }
-
-    75% {
-
-        transform:
-            translate(40px,30px)
-            scale(1.05);
-    }
-
-    100% {
-
-        transform:
-            translate(0,0)
-            scale(1);
-    }
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
 }
 
 /* Styles for topic icons and descriptions */
+/* --- Component Base Styles --- */
 .topic-icon {
-    margin-right: 8px;
-    font-size: 1.4em;
-    display: block;
-    margin-bottom: 12px;
+  margin-bottom: 12px;
+  font-size: 1.4em;
+  display: block;
 }
 
 .topic-description {
-    font-size: 0.9em;
-    color: var(--text-light);
-    display: block;
-    margin-top: 8px;
-    line-height: 1.4;
+  font-size: 0.9em;
+  color: var(--text-light);
+  display: block;
+  margin-top: 8px;
+  line-height: 1.4;
 }
 
-/* Make final quiz overview features grid render as clear, symmetric, well-spaced vertical boxes */
+/* --- Features Grid Layout --- */
 .page-final-quiz .features-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 2rem;
-    margin-top: 2rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 2rem;
 }
 
 .page-final-quiz .features-grid .feature-card {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: flex-start;
-    text-align: center;
-    padding: 1.75rem 1.5rem;
-    border-radius: var(--radius-md);
-    min-height: 200px;
-    box-shadow: var(--shadow-md);
-    background: var(--surface-1);
-    border: 1px solid var(--border);
-    transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 1.75rem 1.5rem;
+  border-radius: var(--radius-md);
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  transition: var(--transition);
+  min-height: auto; /* Ensures cards are only as tall as their content */
 }
 
 .page-final-quiz .features-grid .feature-card h3 {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    font-size: 1.4rem;
-    margin-bottom: 0.75rem;
+  font-size: 1.4rem;
+  margin-bottom: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
-.page-final-quiz .features-grid .feature-card p {
-    font-size: 1rem;
-    margin: 0;
+/* --- Optimized Responsive Overrides --- */
+@media (max-width: 1100px) {
+  .page-final-quiz .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
-@media (max-width: 900px) {
-    .page-final-quiz .features-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (max-width: 600px) {
-    .page-final-quiz .features-grid {
-        grid-template-columns: 1fr;
-    }
-    .page-final-quiz .features-grid .feature-card {
-        aspect-ratio: auto; /* let it grow naturally on tiny devices */
-        min-height: auto;
-    }
+@media (max-width: 768px) {
+  .page-final-quiz .features-grid {
+    grid-template-columns: 1fr;
+    /* This ensures the single column is centered on the page */
+    justify-items: center; 
+  }
+  
+  .page-final-quiz .features-grid .feature-card {
+    width: 100%;       /* Takes full width */
+    max-width: 400px;  /* Keeps it from being too wide */
+    padding: 1.25rem 1rem;
+  }
 }
 
 /* ==================================================
@@ -1013,774 +862,632 @@ p {
    APPEND THIS BELOW PART 1
    ================================================== */
 
-
 /* ==================================================
    13. ABOUT SECTION
    ================================================== */
 
 .about {
-    position: relative;
+  position: relative;
 }
 
 .about-grid {
+  width: var(--container);
 
-    width: var(--container);
+  margin: 0 auto;
 
-    margin: 0 auto;
+  display: grid;
 
-    display: grid;
+  grid-template-columns: repeat(3, 1fr);
 
-    grid-template-columns:
-        repeat(3, 1fr);
-
-    gap: 2rem;
+  gap: 2rem;
 }
 
 .about .card {
+  min-height: 260px;
 
-    min-height: 260px;
+  display: flex;
 
-    display: flex;
+  flex-direction: column;
 
-    flex-direction: column;
-
-    justify-content: flex-start;
+  justify-content: flex-start;
 }
 
 .about .card h3 {
+  margin-bottom: 1rem;
 
-    margin-bottom: 1rem;
-
-    color: var(--text);
+  color: var(--text);
 }
 
 .about .card p {
-
-    color: var(--text-muted);
+  color: var(--text-muted);
 }
-
 
 /* ==================================================
    14. ROADMAP SECTION
    ================================================== */
 
 .roadmap {
-    position: relative;
+  position: relative;
 }
 
+/* --- BASE MOBILE-FIRST STYLES (Applies to phones by default) --- */
 .roadmap-container {
+  width: var(--container, 90%);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  position: relative;
+}
 
-    width: var(--container);
-
-    margin: 0 auto;
-
-    display: grid;
-
-    grid-template-columns:
-        repeat(4, 1fr);
-
-    gap: 2rem;
-
-    position: relative;
+.roadmap-row {
+  display: flex;
+  flex-direction: column; /* Stack cards vertically on mobile */
+  gap: 1.5rem;
+  width: 100%;
 }
 
 .roadmap-container::before {
-
-    content: "";
-
-    position: absolute;
-
-    top: 50%;
-    left: 0;
-
-    width: 100%;
-    height: 3px;
-
-    background:
-        linear-gradient(
-            90deg,
-            var(--primary),
-            var(--accent)
-        );
-
-    transform:
-        translateY(-50%);
-
-    opacity: 0.25;
-
-    z-index: -1;
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  transform: translateY(-50%);
+  opacity: 0.25;
+  z-index: -1;
 }
 
 .roadmap-card {
+  position: relative;
+  padding: 2rem;
+  border-radius: var(--radius-md);
+  text-align: center;
+  color: var(--text);
+  transition: var(--transition);
+  overflow: hidden;
+  min-height: 180px;
+  width: 100%; /* Stretch nicely across mobile screens */
 
-    position: relative;
-
-    padding: 2rem;
-
-    border-radius: var(--radius-md);
-
-    text-align: center;
-
-    color: var(--text);
-
-    transition: var(--transition);
-
-    overflow: hidden;
-
-    min-height: 220px;
-
-    display: flex;
-
-    flex-direction: column;
-
-    justify-content: center;
-
-    gap: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1rem;
 }
 
 .roadmap-card span {
-
-    width: 60px;
-    height: 60px;
-
-    margin: 0 auto;
-
-    display: flex;
-
-    align-items: center;
-    justify-content: center;
-
-    border-radius: 50%;
-
-    background:
-        var(--gradient-yellow);
-
-    color: #000;
-
-    font-weight: 800;
-
-    font-size: 1.2rem;
+  width: 60px;
+  height: 60px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--gradient-yellow);
+  color: #000;
+  font-weight: 800;
+  font-size: 1.2rem;
 }
 
 .roadmap-card h3 {
-
-    color: var(--text);
+  color: var(--text);
 }
 
 .roadmap-card p {
-
-    font-size: 0.95rem;
+  font-size: 0.95rem;
 }
 
 .roadmap-card:hover {
-
-    transform:
-        translateY(-12px)
-        scale(1.02);
-
-    box-shadow:
-        0 25px 50px rgba(0,0,0,0.25);
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
 }
 
 .roadmap-card::after {
-
-    content: "";
-
-    position: absolute;
-
-    inset: 0;
-
-    background:
-        linear-gradient(
-            135deg,
-            rgba(255,255,255,0.08),
-            transparent
-        );
-
-    opacity: 0;
-
-    transition: var(--transition);
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.08), transparent);
+  opacity: 0;
+  transition: var(--transition);
 }
 
 .roadmap-card:hover::after {
-
-    opacity: 1;
+  opacity: 1;
 }
 
+/* ==========================================================================
+   DESKTOP ONLY CODE 
+   (Phones completely ignore everything inside these brackets!)
+   ========================================================================== */
+@media (min-width: 1050px) {
+  .roadmap-container {
+    width: 95%;
+    max-width: 1400px;
+    gap: 2rem;
+  }
+
+  .roadmap-row {
+    flex-direction: row; /* Side-by-side layout on desktop */
+    justify-content: center; /* Centers the rows horizontally */
+    gap: 2rem;
+    width: 100%;
+  }
+
+  .roadmap-card {
+    flex: none; /* Stops desktop stretching bugs */
+    width: 230px; /* Forces identical box sizes on desktop */
+    min-height: 220px;
+  }
+}
 
 /* ==================================================
    15. FEATURES SECTION
    ================================================== */
 
 .features {
-    position: relative;
+  position: relative;
 }
 
 .feature-grid {
+  width: var(--container);
+  margin: 0 auto;
 
-    width: var(--container);
-
-    margin: 0 auto;
-
-    display: grid;
-
-    grid-template-columns:
-        repeat(auto-fit, minmax(240px, 1fr));
-
-    gap: 2rem;
+  /* Changed from Grid to Flexbox to allow bottom items to center */
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* This handles the centering magic for bottom items! */
+  gap: 2rem;
 }
 
 .feature-card {
+  text-align: center;
+  padding: 2.5rem 2rem;
+  border-radius: var(--radius-md);
+  transition: var(--transition);
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
 
-    text-align: center;
-
-    padding: 2.5rem 2rem;
-
-    border-radius: var(--radius-md);
-
-    transition: var(--transition);
-
-    background:
-        rgba(255,255,255,0.08);
-
-    backdrop-filter:
-        blur(16px);
-
-    border:
-        1px solid rgba(255,255,255,0.12);
+  /* Fluid sizing: fills space up to 300px, then wraps smoothly */
+  flex: 1 1 260px;
+  max-width: 270px; /* Prevents cards from getting abnormally wide on big screens */
 }
 
 .feature-card:hover {
-
-    transform:
-        translateY(-10px);
-
-    box-shadow:
-        0 25px 50px rgba(0,0,0,0.2);
+  transform: translateY(-10px);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
 }
 
 .feature-icon {
-
-    width: 80px;
-    height: 80px;
-
-    margin: 0 auto 1.5rem;
-
-    display: flex;
-
-    align-items: center;
-    justify-content: center;
-
-    border-radius: 50%;
-
-    font-size: 2rem;
-
-    background:
-        linear-gradient(
-            135deg,
-            rgba(247,223,30,0.2),
-            rgba(99,102,241,0.2)
-        );
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 2rem;
+  background: linear-gradient(
+    135deg,
+    rgba(247, 223, 30, 0.2),
+    rgba(99, 102, 241, 0.2)
+  );
 }
 
 .feature-card h3 {
-
-    margin-bottom: 1rem;
-
-    color: var(--text);
+  margin-bottom: 1rem;
+  color: var(--text);
 }
-
 
 /* ==================================================
    16. PROGRESS TRACKER
    ================================================== */
 
 .progress-section {
-    position: relative;
+  position: relative;
 }
 
 .progress-card {
+  width: min(900px, 90%);
 
-    width: min(900px, 90%);
+  margin: 0 auto;
 
-    margin: 0 auto;
+  padding: 2.5rem;
 
-    padding: 2.5rem;
-
-    border-radius: var(--radius-lg);
+  border-radius: var(--radius-lg);
 }
 
 .progress-header {
+  display: flex;
 
-    display: flex;
+  justify-content: space-between;
 
-    justify-content: space-between;
+  align-items: center;
 
-    align-items: center;
-
-    margin-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
 }
 
 .progress-header h3 {
-
-    color: var(--text);
+  color: var(--text);
 }
 
 #progressPercentage {
+  font-size: 1.2rem;
 
-    font-size: 1.2rem;
+  font-weight: 700;
 
-    font-weight: 700;
-
-    color: var(--primary);
+  color: var(--primary);
 }
 
 .progress-bar {
+  width: 100%;
 
-    width: 100%;
+  height: 18px;
 
-    height: 18px;
+  background: var(--surface-1);
 
-    background: var(--surface-1);
+  border-radius: 999px;
 
-    border-radius: 999px;
+  overflow: hidden;
 
-    overflow: hidden;
-
-    margin-bottom: 2rem;
+  margin-bottom: 2rem;
 }
 
 .progress-fill {
+  width: 0%;
 
-    width: 0%;
+  height: 100%;
 
-    height: 100%;
+  border-radius: inherit;
 
-    border-radius: inherit;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
 
-    background:
-        linear-gradient(
-            90deg,
-            var(--primary),
-            var(--accent)
-        );
-
-    transition:
-        width 0.5s ease;
+  transition: width 0.5s ease;
 }
 
 .lesson-progress {
+  display: grid;
 
-    display: grid;
+  grid-template-columns: repeat(2, 1fr);
 
-    grid-template-columns:
-        repeat(2, 1fr);
+  gap: 1rem;
 
-    gap: 1rem;
-
-    margin-bottom: 2rem;
+  margin-bottom: 2rem;
 }
 
 .lesson-item {
+  padding: 1rem;
 
-    padding: 1rem;
+  border-radius: 14px;
 
-    border-radius: 14px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
 
-    background: var(--surface-2);
-    border: 1px solid var(--border);
-
-    transition: var(--transition);
+  transition: var(--transition);
 }
 
 .lesson-item:hover {
-
-    background: var(--surface-1);
+  background: var(--surface-1);
 }
 
 .lesson-item label {
+  display: flex;
 
-    display: flex;
+  align-items: center;
 
-    align-items: center;
+  gap: 0.8rem;
 
-    gap: 0.8rem;
+  color: var(--text);
 
-    color: var(--text);
+  cursor: pointer;
 
-    cursor: pointer;
-
-    font-weight: 500;
+  font-weight: 500;
 }
 
 .lesson-item input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
 
-    width: 20px;
-    height: 20px;
+  accent-color: var(--success);
 
-    accent-color: var(--success);
-
-    cursor: pointer;
+  cursor: pointer;
 }
 
 .lesson-item.completed {
+  background: rgba(16, 185, 129, 0.15);
 
-    background:
-        rgba(16,185,129,0.15);
-
-    border:
-        1px solid rgba(16,185,129,0.3);
+  border: 1px solid rgba(16, 185, 129, 0.3);
 }
 
 .progress-stats {
+  display: grid;
 
-    display: grid;
+  grid-template-columns: repeat(2, 1fr);
 
-    grid-template-columns:
-        repeat(2, 1fr);
-
-    gap: 1rem;
+  gap: 1rem;
 }
 
 .stat-box {
+  text-align: center;
 
-    text-align: center;
+  padding: 1.5rem;
 
-    padding: 1.5rem;
+  border-radius: var(--radius-md);
 
-    border-radius: var(--radius-md);
-
-    background:
-        rgba(255,255,255,0.05);
+  background: rgba(255, 255, 255, 0.05);
 }
 
 .stat-box h4 {
+  font-size: 2rem;
 
-    font-size: 2rem;
+  color: var(--primary);
 
-    color: var(--primary);
-
-    margin-bottom: 0.5rem;
+  margin-bottom: 0.5rem;
 }
 
 .stat-box p {
-
-    font-size: 0.95rem;
+  font-size: 0.95rem;
 }
-
 
 /* ==================================================
    17. CTA SECTION
    ================================================== */
 
 .cta-section {
-
-    padding-top: 2rem;
+  padding-top: 2rem;
 }
 
 .cta-card {
+  width: min(900px, 90%);
 
-    width: min(900px, 90%);
+  margin: 0 auto;
 
-    margin: 0 auto;
+  text-align: center;
 
-    text-align: center;
+  padding: 4rem 2rem;
 
-    padding: 4rem 2rem;
+  border-radius: var(--radius-lg);
 
-    border-radius: var(--radius-lg);
+  position: relative;
 
-    position: relative;
-
-    overflow: hidden;
+  overflow: hidden;
 }
 
 .cta-card::before {
+  content: "";
 
-    content: "";
+  position: absolute;
 
-    position: absolute;
+  inset: 0;
 
-    inset: 0;
+  background: radial-gradient(
+    circle at center,
+    rgba(247, 223, 30, 0.12),
+    transparent 60%
+  );
 
-    background:
-        radial-gradient(
-            circle at center,
-            rgba(247,223,30,0.12),
-            transparent 60%
-        );
-
-    pointer-events: none;
+  pointer-events: none;
 }
 
 .cta-card h2 {
-
-    margin-bottom: 1rem;
+  margin-bottom: 1rem;
 }
 
 .cta-card p {
+  max-width: 650px;
 
-    max-width: 650px;
-
-    margin: 0 auto 2rem;
+  margin: 0 auto 2rem;
 }
-
 
 /* ==================================================
    18. FOOTER
    ================================================== */
 
 .footer {
+  margin-top: var(--section-space);
 
-    margin-top: var(--section-space);
+  padding: 4rem 5% 2rem;
 
-    padding: 4rem 5% 2rem;
+  background: var(--surface-2);
 
-    background: var(--surface-2);
+  backdrop-filter: blur(12px);
 
-    backdrop-filter:
-        blur(12px);
-
-    border-top: 1px solid var(--border);
+  border-top: 1px solid var(--border);
 }
 
 .footer-content {
+  max-width: 1000px;
 
-    max-width: 1000px;
+  margin: 0 auto;
 
-    margin: 0 auto;
-
-    text-align: center;
+  text-align: center;
 }
 
 .footer-content h3 {
+  color: var(--text);
 
-    color: var(--text);
-
-    margin-bottom: 1rem;
+  margin-bottom: 1rem;
 }
 
 .footer-content p {
+  max-width: 700px;
 
-    max-width: 700px;
-
-    margin: 0 auto 1.5rem;
+  margin: 0 auto 1.5rem;
 }
 
 .footer-links {
+  display: flex;
 
-    display: flex;
+  justify-content: center;
 
-    justify-content: center;
+  flex-wrap: wrap;
 
-    flex-wrap: wrap;
+  gap: 1rem;
 
-    gap: 1rem;
-
-    margin-bottom: 2rem;
+  margin-bottom: 2rem;
 }
 
 .footer-links a {
+  color: var(--text);
 
-    color: var(--text);
+  transition: var(--transition);
 
-    transition: var(--transition);
+  padding: 0.4rem 0.8rem;
 
-    padding: 0.4rem 0.8rem;
-
-    border-radius: 999px;
+  border-radius: 999px;
 }
 
 .footer-links a:hover {
+  color: var(--primary);
 
-    color: var(--primary);
-
-    background: var(--surface-1);
+  background: var(--surface-1);
 }
 
 .copyright {
+  font-size: 0.9rem;
 
-    font-size: 0.9rem;
-
-    opacity: 0.8;
+  opacity: 0.8;
 }
-
 
 /* ==================================================
    19. UNIVERSAL HOVER EFFECTS
    ================================================== */
 
 .glass:hover {
-
-    border-color:
-        var(--border);
+  border-color: var(--border);
 }
 
 .feature-card:hover,
 .about .card:hover,
 .roadmap-card:hover {
-
-    backdrop-filter:
-        blur(22px);
+  backdrop-filter: blur(22px);
 }
 
 .btn:active {
-
-    transform:
-        scale(0.97);
+  transform: scale(0.97);
 }
-
 
 /* ==================================================
    20. HOMEPAGE RESPONSIVE DESIGN
    ================================================== */
 
 @media (max-width: 1100px) {
+  .hero {
+    grid-template-columns: 1fr;
 
-    .hero {
+    text-align: center;
 
-        grid-template-columns: 1fr;
+    padding-top: 4rem;
+  }
 
-        text-align: center;
+  .hero-content {
+    align-items: center;
+  }
 
-        padding-top: 4rem;
-    }
+  .hero-card {
+    max-width: 600px;
 
-    .hero-content {
+    margin: 0 auto;
+  }
 
-        align-items: center;
-    }
+  .roadmap-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
 
-    .hero-card {
-
-        max-width: 600px;
-
-        margin: 0 auto;
-    }
-
-    .roadmap-container {
-
-        grid-template-columns:
-            repeat(2, 1fr);
-    }
-
-    .roadmap-container::before {
-
-        display: none;
-    }
+  .roadmap-container::before {
+    display: none;
+  }
 }
-
 
 @media (max-width: 900px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
 
-    .about-grid {
+  .lesson-progress {
+    grid-template-columns: 1fr;
+  }
 
-        grid-template-columns: 1fr;
-    }
+  .progress-stats {
+    grid-template-columns: 1fr;
+  }
 
-    .lesson-progress {
-
-        grid-template-columns: 1fr;
-    }
-
-    .progress-stats {
-
-        grid-template-columns: 1fr;
-    }
-
-    .feature-grid {
-
-        grid-template-columns:
-            repeat(2, 1fr);
-    }
+  .feature-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
-
 
 @media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
 
-    .navbar {
+    gap: 1rem;
 
-        flex-direction: column;
+    padding: 1rem;
+  }
 
-        gap: 1rem;
+  .nav-links {
+    flex-wrap: wrap;
 
-        padding: 1rem;
-    }
+    justify-content: center;
 
-    .nav-links {
+    gap: 0.8rem;
+  }
 
-        flex-wrap: wrap;
+  .hero {
+    min-height: auto;
 
-        justify-content: center;
+    padding-top: 3rem;
+  }
 
-        gap: 0.8rem;
-    }
+  .hero-buttons {
+    justify-content: center;
+  }
 
-    .hero {
+  .roadmap-container {
+    grid-template-columns: 1fr;
+  }
 
-        min-height: auto;
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
 
-        padding-top: 3rem;
-    }
-
-    .hero-buttons {
-
-        justify-content: center;
-    }
-
-    .roadmap-container {
-
-        grid-template-columns: 1fr;
-    }
-
-    .feature-grid {
-
-        grid-template-columns: 1fr;
-    }
-
-    .progress-card,
-    .cta-card {
-
-        width: 95%;
-    }
+  .progress-card,
+  .cta-card {
+    width: 95%;
+  }
 }
 
-
 @media (max-width: 480px) {
+  .section {
+    padding: 4rem 0;
+  }
 
-    .section {
+  .hero-buttons {
+    flex-direction: column;
 
-        padding: 4rem 0;
-    }
+    width: 100%;
+  }
 
-    .hero-buttons {
+  .hero-buttons .btn {
+    width: 100%;
+  }
 
-        flex-direction: column;
+  .progress-header {
+    flex-direction: column;
 
-        width: 100%;
-    }
+    gap: 0.5rem;
+  }
 
-    .hero-buttons .btn {
+  .footer-links {
+    flex-direction: column;
+  }
 
-        width: 100%;
-    }
-
-    .progress-header {
-
-        flex-direction: column;
-
-        gap: 0.5rem;
-    }
-
-    .footer-links {
-
-        flex-direction: column;
-    }
-
-    .roadmap-card {
-
-        min-height: 180px;
-    }
+  .roadmap-card {
+    min-height: 180px;
+  }
 }
 
 /* ==================================================
@@ -1803,492 +1510,434 @@ p {
    APPEND BELOW PART 2
    ================================================== */
 
-
 /* ==================================================
    21. TOPIC HERO
    ================================================== */
 
 .topic-hero {
+  width: var(--container);
 
-    width: var(--container);
+  margin: 0 auto;
 
-    margin: 0 auto;
+  min-height: 75vh;
 
-    min-height: 75vh;
+  display: grid;
 
-    display: grid;
+  /* Default: single-column (no right-side rectangle on most pages) */
+  grid-template-columns: 1fr;
 
-    /* Default: single-column (no right-side rectangle on most pages) */
-    grid-template-columns: 1fr;
+  align-items: center;
 
-    align-items: center;
+  gap: 4rem;
 
-    gap: 4rem;
-
-    padding-top: 3rem;
+  padding-top: 3rem;
 }
 
 .topic-hero .topic-content {
-    max-width: 820px;
+  max-width: 820px;
 }
 
 .topic-content {
+  display: flex;
 
-    display: flex;
+  flex-direction: column;
 
-    flex-direction: column;
-
-    gap: 1.5rem;
+  gap: 1.5rem;
 }
 
 .topic-content p {
-
-    max-width: 700px;
+  max-width: 700px;
 }
 
 /* Final Quiz - hero stats (20 Questions / 6 Topics / 1 Certificate) */
 .hero-stats {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1rem;
-    margin-top: 1.25rem;
-    width: min(560px, 100%);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.25rem;
+  width: min(560px, 100%);
 }
 
 .hero-stats .stat-card {
-    padding: 1.1rem 1.25rem;
-    border-radius: var(--radius-md);
-    text-align: center;
-    border: 1px solid var(--border);
-    background: var(--surface-2);
-    box-shadow: var(--shadow-sm);
-    transition: var(--transition);
+  padding: 1.1rem 1.25rem;
+  border-radius: var(--radius-md);
+  text-align: center;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
 }
 
 .hero-stats .stat-card:hover {
-    transform: translateY(-6px);
-    background: var(--surface-1);
-    box-shadow: var(--shadow-md);
+  transform: translateY(-6px);
+  background: var(--surface-1);
+  box-shadow: var(--shadow-md);
 }
 
 .hero-stats .stat-card h3 {
-    font-size: 2.25rem;
-    font-weight: 900;
-    letter-spacing: -0.02em;
-    color: var(--text);
-    line-height: 1;
-    margin-bottom: 0.35rem;
+  font-size: 2.25rem;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  line-height: 1;
+  margin-bottom: 0.35rem;
 }
 
 .hero-stats .stat-card p {
-    font-size: 0.85rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--text-light);
-    margin: 0;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-light);
+  margin: 0;
 }
 
 @media (max-width: 768px) {
-    .hero-stats {
-        grid-template-columns: 1fr;
-        width: 100%;
-    }
+  .hero-stats {
+    grid-template-columns: 1fr;
+    width: 100%;
+  }
 }
 
 .topic-illustration {
-    /* Hidden on all pages by default (enabled only on Final Quiz) */
-    display: none;
+  /* Hidden on all pages by default (enabled only on Final Quiz) */
+  display: none;
 
-    /* (styles kept for Final Quiz override) */
-    min-height: 350px;
+  /* (styles kept for Final Quiz override) */
+  min-height: 350px;
 
-    padding: 2rem;
+  padding: 2rem;
 
-    border-radius: var(--radius-lg);
+  border-radius: var(--radius-lg);
 
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-    gap: 1.25rem;
-    text-align: center;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 1.25rem;
+  text-align: center;
 
-    position: relative;
+  position: relative;
 
-    overflow: hidden;
+  overflow: hidden;
 
-    /* Use the old circle's color treatment on the whole card */
-    background:
-        linear-gradient(
-            135deg,
-            rgba(247,223,30,0.14),
-            rgba(99,102,241,0.14)
-        );
+  /* Use the old circle's color treatment on the whole card */
+  background: linear-gradient(
+    135deg,
+    rgba(247, 223, 30, 0.14),
+    rgba(99, 102, 241, 0.14)
+  );
 }
 
 .topic-illustration::before {
+  content: none;
 
-    content: none;
+  position: absolute;
 
-    position: absolute;
+  inset: 0;
 
-    inset: 0;
-
-    background: none;
+  background: none;
 }
 
 .topic-diagram {
-    /* Keep the content (emoji / code snippet), but remove the inner circle UI */
-    display: block;
-    width: auto;
-    height: auto;
-    padding: 0;
-    margin: 0;
-    border: none;
-    border-radius: 0;
-    background: transparent;
+  /* Keep the content (emoji / code snippet), but remove the inner circle UI */
+  display: block;
+  width: auto;
+  height: auto;
+  padding: 0;
+  margin: 0;
+  border: none;
+  border-radius: 0;
+  background: transparent;
 
-    color: var(--text);
-    font-size: 2.25rem;
-    font-weight: 800;
-    line-height: 1.1;
+  color: var(--text);
+  font-size: 2.25rem;
+  font-weight: 800;
+  line-height: 1.1;
 }
-
 
 /* ==================================================
    22. THEORY SECTION
    ================================================== */
 
 .theory-section {
+  width: var(--container);
 
-    width: var(--container);
-
-    margin: 0 auto;
+  margin: 0 auto;
 }
 
 .theory-grid {
+  display: grid;
 
-    display: grid;
+  grid-template-columns: repeat(3, 1fr);
 
-    grid-template-columns:
-        repeat(3, 1fr);
-
-    gap: 2rem;
+  gap: 2rem;
 }
 
 .theory-card {
+  padding: 2rem;
 
-    padding: 2rem;
+  border-radius: var(--radius-md);
 
-    border-radius: var(--radius-md);
-
-    transition: var(--transition);
+  transition: var(--transition);
 }
 
 .theory-card h3 {
+  margin-bottom: 1rem;
 
-    margin-bottom: 1rem;
-
-    color: var(--text);
+  color: var(--text);
 }
 
 .theory-card ul {
+  margin-top: 1.25rem;
+  padding-left: 0;
 
-    margin-top: 1.25rem;
-    padding-left: 0;
-
-    display: grid;
-    gap: 0.7rem;
+  display: grid;
+  gap: 0.7rem;
 }
 
 .theory-card li {
-    position: relative;
-    padding: 0.7rem 0.9rem 0.7rem 2.1rem;
+  position: relative;
+  padding: 0.7rem 0.9rem 0.7rem 2.1rem;
 
-    border-radius: 14px;
-    border: 1px solid var(--border);
-    background: var(--surface-2);
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
 
-    color: var(--text);
-    line-height: 1.45;
+  color: var(--text);
+  line-height: 1.45;
 
-    font-family:
-        ui-monospace,
-        SFMono-Regular,
-        Menlo,
-        Monaco,
-        Consolas,
-        "Liberation Mono",
-        "Courier New",
-        monospace;
+  font-family:
+    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    "Courier New", monospace;
 }
 
 .theory-card li::before {
-    content: "→";
-    position: absolute;
-    left: 0.85rem;
-    top: 0.62rem;
-    color: var(--primary);
-    font-weight: 900;
+  content: "→";
+  position: absolute;
+  left: 0.85rem;
+  top: 0.62rem;
+  color: var(--primary);
+  font-weight: 900;
 }
 
 /* The last item is usually the "key point" — make it read like a pointer/takeaway */
 .theory-card li:last-child {
-    font-family: inherit;
-    background: var(--surface-1);
-    color: var(--text);
+  font-family: inherit;
+  background: var(--surface-1);
+  color: var(--text);
 }
-
 
 /* ==================================================
    23. VISUAL EXPLANATION CARDS
    ================================================== */
 
 .visual-grid {
+  width: var(--container);
 
-    width: var(--container);
+  margin: 0 auto;
 
-    margin: 0 auto;
+  display: grid;
 
-    display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
 
-    grid-template-columns:
-        repeat(auto-fit, minmax(250px, 1fr));
-
-    gap: 2rem;
+  gap: 2rem;
 }
 
 .visual-card {
+  padding: 2rem;
 
-    padding: 2rem;
+  text-align: center;
 
-    text-align: center;
+  border-radius: var(--radius-md);
 
-    border-radius: var(--radius-md);
-
-    transition: var(--transition);
+  transition: var(--transition);
 }
 
 .visual-card:hover {
-
-    transform:
-        translateY(-8px);
+  transform: translateY(-8px);
 }
 
 .visual-icon {
+  width: 90px;
+  height: 90px;
 
-    width: 90px;
-    height: 90px;
+  margin: 0 auto 1rem;
 
-    margin: 0 auto 1rem;
+  border-radius: 50%;
 
-    border-radius: 50%;
+  display: flex;
 
-    display: flex;
+  align-items: center;
 
-    align-items: center;
+  justify-content: center;
 
-    justify-content: center;
+  font-size: 2rem;
 
-    font-size: 2rem;
-
-    background:
-        rgba(255,255,255,0.08);
+  background: rgba(255, 255, 255, 0.08);
 }
 
 .visual-card h3 {
-
-    margin-bottom: 1rem;
+  margin-bottom: 1rem;
 }
-
 
 /* ==================================================
    24. CODE EXAMPLES
    ================================================== */
 
 .code-section {
+  width: var(--container);
 
-    width: var(--container);
-
-    margin: 0 auto;
+  margin: 0 auto;
 }
 
 .code-grid {
+  display: grid;
 
-    display: grid;
-
-    gap: 2rem;
+  gap: 2rem;
 }
 
 .code-card {
+  border-radius: var(--radius-md);
 
-    border-radius: var(--radius-md);
+  overflow: hidden;
 
-    overflow: hidden;
-
-    border:
-        1px solid var(--code-border);
+  border: 1px solid var(--code-border);
 }
 
 .code-header {
+  padding: 1rem 1.5rem;
 
-    padding: 1rem 1.5rem;
+  background: var(--surface-2);
 
-    background: var(--surface-2);
+  color: var(--text);
 
-    color: var(--text);
-
-    font-weight: 600;
+  font-weight: 600;
 }
 
 .code-block {
+  padding: 2rem;
 
-    padding: 2rem;
+  overflow-x: auto;
 
-    overflow-x: auto;
-
-    background: var(--code-bg);
+  background: var(--code-bg);
 }
 
 .code-block pre {
+  color: var(--code-text);
 
-    color: var(--code-text);
+  font-family: Consolas, monospace;
 
-    font-family:
-        Consolas,
-        monospace;
+  line-height: 1.8;
 
-    line-height: 1.8;
-
-    font-size: 0.95rem;
+  font-size: 0.95rem;
 }
 
 .code-block code {
-
-    color: #f7df1e;
+  color: #f7df1e;
 }
-
 
 /* ==================================================
    25. INTERACTIVE TOOLS
    ================================================== */
 
 .tool-section {
+  width: var(--container);
 
-    width: var(--container);
-
-    margin: 0 auto;
+  margin: 0 auto;
 }
 
 .tool-card {
+  max-width: 850px;
 
-    max-width: 850px;
+  margin: 0 auto;
 
-    margin: 0 auto;
+  padding: 2.5rem;
 
-    padding: 2.5rem;
-
-    border-radius: var(--radius-lg);
+  border-radius: var(--radius-lg);
 }
 
 .tool-card h3 {
+  margin-bottom: 1rem;
 
-    margin-bottom: 1rem;
-
-    text-align: center;
+  text-align: center;
 }
 
 .tool-description {
+  text-align: center;
 
-    text-align: center;
-
-    margin-bottom: 2rem;
+  margin-bottom: 2rem;
 }
 
 .tool-form {
+  display: flex;
 
-    display: flex;
+  flex-direction: column;
 
-    flex-direction: column;
-
-    gap: 1rem;
+  gap: 1rem;
 }
 
 .tool-row {
+  display: flex;
 
-    display: flex;
+  gap: 1rem;
 
-    gap: 1rem;
-
-    flex-wrap: wrap;
+  flex-wrap: wrap;
 }
 
 .tool-input {
+  flex: 1;
 
-    flex: 1;
+  min-width: 220px;
 
-    min-width: 220px;
+  padding: 1rem 1.2rem;
 
-    padding: 1rem 1.2rem;
+  border-radius: 12px;
 
-    border-radius: 12px;
+  border: 1px solid var(--input-border);
 
-    border:
-        1px solid var(--input-border);
+  background: var(--input-bg);
 
-    background: var(--input-bg);
+  color: var(--text);
 
-    color: var(--text);
+  outline: none;
 
-    outline: none;
-
-    transition: var(--transition);
+  transition: var(--transition);
 }
 
 .tool-input:focus {
+  border-color: var(--primary);
 
-    border-color: var(--primary);
-
-    box-shadow:
-        0 0 20px rgba(247,223,30,0.2);
+  box-shadow: 0 0 20px rgba(247, 223, 30, 0.2);
 }
 
 .tool-input::placeholder {
-
-    color: var(--text-light);
-    opacity: 0.7;
+  color: var(--text-light);
+  opacity: 0.7;
 }
 
 .tool-button {
+  padding: 1rem 1.5rem;
 
-    padding:
-        1rem 1.5rem;
+  border: none;
 
-    border: none;
+  border-radius: 12px;
 
-    border-radius: 12px;
+  cursor: pointer;
 
-    cursor: pointer;
+  font-weight: 600;
 
-    font-weight: 600;
+  background: var(--gradient-yellow);
 
-    background:
-        var(--gradient-yellow);
+  color: #000;
 
-    color: #000;
-
-    transition: var(--transition);
+  transition: var(--transition);
 }
 
 .tool-button:hover {
+  transform: translateY(-3px);
 
-    transform:
-        translateY(-3px);
-
-    box-shadow:
-        0 15px 30px rgba(247,223,30,0.25);
+  box-shadow: 0 15px 30px rgba(247, 223, 30, 0.25);
 }
-
 
 /* ==================================================
    CALCULATOR BUTTONS
@@ -2296,449 +1945,384 @@ p {
 
 .calc-buttons,
 .calculator-buttons {
+  display: flex;
 
-    display: flex;
+  flex-wrap: wrap;
 
-    flex-wrap: wrap;
+  gap: 1rem;
 
-    gap: 1rem;
+  justify-content: center;
 
-    justify-content: center;
-
-    /* space between inputs and operations */
-    margin-top: 1.25rem;
+  /* space between inputs and operations */
+  margin-top: 1.25rem;
 }
 
 .calc-buttons button,
 .calculator-buttons button {
-
-    min-width: 120px;
+  min-width: 120px;
 }
-
 
 /* ==================================================
    26. TOOL OUTPUTS
    ================================================== */
 
 .tool-output {
+  margin-top: 2rem;
 
-    margin-top: 2rem;
+  padding: 1.5rem;
 
-    padding: 1.5rem;
+  border-radius: var(--radius-md);
 
-    border-radius: var(--radius-md);
+  text-align: center;
 
-    text-align: center;
-
-    background: var(--surface-2);
-    border: 1px solid var(--border);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
 }
 
 .output-title {
+  font-weight: 700;
 
-    font-weight: 700;
+  margin-bottom: 0.5rem;
 
-    margin-bottom: 0.5rem;
-
-    color: var(--primary);
+  color: var(--primary);
 }
 
 .output-value {
+  color: var(--text);
 
-    color: var(--text);
+  font-size: 1.2rem;
 
-    font-size: 1.2rem;
-
-    font-weight: 600;
+  font-weight: 600;
 }
 
 .success-output {
+  border: 1px solid rgba(16, 185, 129, 0.3);
 
-    border:
-        1px solid rgba(16,185,129,0.3);
-
-    background:
-        rgba(16,185,129,0.12);
+  background: rgba(16, 185, 129, 0.12);
 }
 
 .danger-output {
+  border: 1px solid rgba(239, 68, 68, 0.3);
 
-    border:
-        1px solid rgba(239,68,68,0.3);
-
-    background:
-        rgba(239,68,68,0.12);
+  background: rgba(239, 68, 68, 0.12);
 }
-
 
 /* ==================================================
    MULTIPLICATION TABLE OUTPUT
    ================================================== */
 
 .table-output {
+  margin-top: 2rem;
 
-    margin-top: 2rem;
+  padding: 1.5rem;
 
-    padding: 1.5rem;
+  border-radius: var(--radius-md);
 
-    border-radius: var(--radius-md);
-
-    background: var(--surface-2);
-    border: 1px solid var(--border);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
 }
 
 .table-output p {
+  margin-bottom: 0.7rem;
 
-    margin-bottom: 0.7rem;
-
-    color: var(--text);
+  color: var(--text);
 }
-
 
 /* ==================================================
    27. REAL WORLD EXAMPLES
    ================================================== */
 
 .real-world {
+  width: var(--container);
 
-    width: var(--container);
-
-    margin: 0 auto;
+  margin: 0 auto;
 }
 
 .real-grid {
+  display: grid;
 
-    display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
 
-    grid-template-columns:
-        repeat(auto-fit, minmax(280px, 1fr));
-
-    gap: 2rem;
+  gap: 2rem;
 }
 
 .real-card {
+  padding: 2rem;
 
-    padding: 2rem;
+  border-radius: var(--radius-md);
 
-    border-radius: var(--radius-md);
-
-    transition: var(--transition);
+  transition: var(--transition);
 }
 
 .real-card:hover {
-
-    transform:
-        translateY(-8px);
+  transform: translateY(-8px);
 }
 
 .real-card h3 {
+  margin-bottom: 1rem;
 
-    margin-bottom: 1rem;
-
-    color: var(--text);
+  color: var(--text);
 }
-
 
 /* ==================================================
    28. MINI QUIZ UI
    ================================================== */
 
 .quiz-section {
+  width: var(--container);
 
-    width: var(--container);
-
-    margin: 0 auto;
+  margin: 0 auto;
 }
 
 .quiz-card {
+  max-width: 850px;
 
-    max-width: 850px;
+  margin: 0 auto;
 
-    margin: 0 auto;
+  padding: 2.5rem;
 
-    padding: 2.5rem;
-
-    border-radius: var(--radius-lg);
+  border-radius: var(--radius-lg);
 }
 
 .quiz-header {
+  display: flex;
 
-    display: flex;
+  justify-content: space-between;
 
-    justify-content: space-between;
+  align-items: center;
 
-    align-items: center;
-
-    margin-bottom: 2rem;
+  margin-bottom: 2rem;
 }
 
 .quiz-title {
-
-    color: var(--text);
+  color: var(--text);
 }
 
 .quiz-progress {
+  color: var(--primary);
 
-    color: var(--primary);
-
-    font-weight: 700;
+  font-weight: 700;
 }
 
 .quiz-question {
+  font-size: 1.4rem;
 
-    font-size: 1.4rem;
+  color: var(--text);
 
-    color: var(--text);
+  margin-bottom: 2rem;
 
-    margin-bottom: 2rem;
-
-    line-height: 1.5;
+  line-height: 1.5;
 }
 
 .quiz-options {
+  display: grid;
 
-    display: grid;
-
-    gap: 1rem;
+  gap: 1rem;
 }
 
 .quiz-option {
+  width: 100%;
 
-    width: 100%;
+  text-align: left;
 
-    text-align: left;
+  padding: 1rem 1.2rem;
 
-    padding: 1rem 1.2rem;
+  border-radius: 12px;
 
-    border-radius: 12px;
+  border: 1px solid var(--border);
 
-    border:
-        1px solid var(--border);
+  background: var(--surface-2);
 
-    background: var(--surface-2);
+  color: var(--text);
 
-    color: var(--text);
+  cursor: pointer;
 
-    cursor: pointer;
-
-    transition: var(--transition);
+  transition: var(--transition);
 }
 
 .quiz-option:hover {
+  background: var(--surface-1);
 
-    background: var(--surface-1);
-
-    transform:
-        translateX(4px);
+  transform: translateX(4px);
 }
-
 
 /* ==================================================
    29. QUIZ FEEDBACK
    ================================================== */
 
 .feedback {
+  margin-top: 1.5rem;
 
-    margin-top: 1.5rem;
+  padding: 1rem;
 
-    padding: 1rem;
+  border-radius: 12px;
 
-    border-radius: 12px;
+  font-weight: 600;
 
-    font-weight: 600;
+  text-align: center;
 
-    text-align: center;
-
-    display: none;
+  display: none;
 }
 
 .feedback.correct {
+  display: block;
 
-    display: block;
+  color: #10b981;
 
-    color: #10b981;
+  background: rgba(16, 185, 129, 0.12);
 
-    background:
-        rgba(16,185,129,0.12);
-
-    border:
-        1px solid rgba(16,185,129,0.25);
+  border: 1px solid rgba(16, 185, 129, 0.25);
 }
 
 .feedback.incorrect {
+  display: block;
 
-    display: block;
+  color: #ef4444;
 
-    color: #ef4444;
+  background: rgba(239, 68, 68, 0.12);
 
-    background:
-        rgba(239,68,68,0.12);
-
-    border:
-        1px solid rgba(239,68,68,0.25);
+  border: 1px solid rgba(239, 68, 68, 0.25);
 }
 
 .quiz-next {
+  margin-top: 2rem;
 
-    margin-top: 2rem;
-
-    display: none;
+  display: none;
 }
 
 .quiz-next.show {
-
-    display: inline-flex;
+  display: inline-flex;
 }
 
 .quiz-score {
+  margin-top: 2rem;
 
-    margin-top: 2rem;
+  text-align: center;
 
-    text-align: center;
+  color: var(--primary);
 
-    color: var(--primary);
+  font-size: 1.3rem;
 
-    font-size: 1.3rem;
-
-    font-weight: 700;
+  font-weight: 700;
 }
-
 
 /* ==================================================
    30. NEXT LESSON CTA
    ================================================== */
 
 .next-lesson {
+  width: var(--container);
 
-    width: var(--container);
-
-    margin: 0 auto;
+  margin: 0 auto;
 }
 
 .next-card {
+  max-width: 850px;
 
-    max-width: 850px;
+  margin: 0 auto;
 
-    margin: 0 auto;
+  padding: 3rem;
 
-    padding: 3rem;
+  text-align: center;
 
-    text-align: center;
-
-    border-radius: var(--radius-lg);
+  border-radius: var(--radius-lg);
 }
 
 .next-card h2 {
-
-    margin-bottom: 1rem;
+  margin-bottom: 1rem;
 }
 
 .next-card p {
-
-    margin-bottom: 2rem;
+  margin-bottom: 2rem;
 }
-
 
 /* ==================================================
    31. TOPIC PAGE RESPONSIVE
    ================================================== */
 
 @media (max-width: 1100px) {
+  .topic-hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+    display: flex;          /* Force flex on mobile/tablet */
+    flex-direction: column; /* Stack vertically */
+    align-items: center;    /* Center everything horizontally */
+  }
 
-    .topic-hero {
+  .topic-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;       /* Forces it to take up the full screen width */
+    max-width: 100%;   /* Overrides any desktop width constraints */
+  }
 
-        grid-template-columns: 1fr;
+  .topic-illustration {
+    max-width: 600px;
+    margin: 0 auto;
+  }
 
-        text-align: center;
-    }
-
-    .topic-content {
-
-        align-items: center;
-    }
-
-    .topic-illustration {
-
-        max-width: 600px;
-
-        margin: 0 auto;
-    }
-
-    .theory-grid {
-
-        grid-template-columns: 1fr;
-    }
+  .theory-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 768px) {
+  .tool-card,
+  .quiz-card,
+  .next-card {
+    padding: 2rem 1.5rem;
+  }
 
-    .tool-card,
-    .quiz-card,
-    .next-card {
+  .tool-row {
+    flex-direction: column;
+  }
 
-        padding: 2rem 1.5rem;
-    }
+  .calc-buttons {
+    flex-direction: column;
+  }
 
-    .tool-row {
+  .calc-buttons button {
+    width: 100%;
+  }
 
-        flex-direction: column;
-    }
+  .quiz-header {
+    flex-direction: column;
 
-    .calc-buttons {
+    gap: 1rem;
+  }
 
-        flex-direction: column;
-    }
+  .quiz-question {
+    font-size: 1.15rem;
+  }
 
-    .calc-buttons button {
+  .topic-diagram {
+    width: 180px;
+    height: 180px;
 
-        width: 100%;
-    }
-
-    .quiz-header {
-
-        flex-direction: column;
-
-        gap: 1rem;
-    }
-
-    .quiz-question {
-
-        font-size: 1.15rem;
-    }
-
-    .topic-diagram {
-
-        width: 180px;
-        height: 180px;
-
-        font-size: 1.5rem;
-    }
+    font-size: 1.5rem;
+  }
 }
 
 @media (max-width: 480px) {
+  .tool-card,
+  .quiz-card {
+    padding: 1.5rem;
+  }
 
-    .tool-card,
-    .quiz-card {
+  .visual-card,
+  .real-card,
+  .theory-card {
+    padding: 1.5rem;
+  }
 
-        padding: 1.5rem;
-    }
+  .code-block {
+    padding: 1.25rem;
+  }
 
-    .visual-card,
-    .real-card,
-    .theory-card {
-
-        padding: 1.5rem;
-    }
-
-    .code-block {
-
-        padding: 1.25rem;
-    }
-
-    .topic-hero {
-
-        gap: 2rem;
-    }
+  .topic-hero {
+    gap: 2rem;
+  }
 }
 
 /* ==================================================
@@ -2764,701 +2348,594 @@ p {
 
 ================================================== */
 
-
 /* ==================================================
    32. FINAL QUIZ LAYOUT
 ================================================== */
 
 .final-quiz-section {
+  width: var(--container);
 
-    width: var(--container);
+  margin: 0 auto;
 
-    margin: 0 auto;
-
-    padding-top: 4rem;
+  padding-top: 4rem;
 }
 
 .final-quiz-container {
+  max-width: 950px;
 
-    max-width: 950px;
+  margin: 0 auto;
 
-    margin: 0 auto;
+  padding: 2.5rem;
 
-    padding: 2.5rem;
-
-    border-radius: var(--radius-lg);
+  border-radius: var(--radius-lg);
 }
 
 .quiz-meta {
+  display: flex;
 
-    display: flex;
+  justify-content: space-between;
 
-    justify-content: space-between;
+  align-items: center;
 
-    align-items: center;
+  margin-bottom: 2rem;
 
-    margin-bottom: 2rem;
+  flex-wrap: wrap;
 
-    flex-wrap: wrap;
-
-    gap: 1rem;
+  gap: 1rem;
 }
 
 .quiz-counter {
+  color: var(--primary);
 
-    color: var(--primary);
+  font-weight: 700;
 
-    font-weight: 700;
-
-    font-size: 1.1rem;
+  font-size: 1.1rem;
 }
 
 .quiz-score-live {
-    color: var(--text);
+  color: var(--text);
 
-    font-weight: 600;
+  font-weight: 600;
 }
-
 
 /* ==================================================
    33. QUIZ PROGRESS SYSTEM
 ================================================== */
 
 .quiz-progress-wrapper {
-
-    margin-bottom: 2rem;
+  margin-bottom: 2rem;
 }
 
 .quiz-progress-bar {
+  width: 100%;
 
-    width: 100%;
+  height: 16px;
 
-    height: 16px;
+  border-radius: 999px;
 
-    border-radius: 999px;
+  overflow: hidden;
 
-    overflow: hidden;
-
-    background: var(--surface-1);
+  background: var(--surface-1);
 }
 
 .quiz-progress-fill {
+  width: 0%;
 
-    width: 0%;
+  height: 100%;
 
-    height: 100%;
+  border-radius: inherit;
 
-    border-radius: inherit;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
 
-    background:
-        linear-gradient(
-            90deg,
-            var(--primary),
-            var(--accent)
-        );
-
-    transition:
-        width 0.4s ease;
+  transition: width 0.4s ease;
 }
-
 
 /* ==================================================
    34. QUIZ QUESTION CARD
 ================================================== */
 
 .final-question {
-
-    margin-bottom: 2rem;
+  margin-bottom: 2rem;
 }
 
 .final-question h3 {
+  color: var(--text);
 
-    color: var(--text);
-
-    line-height: 1.5;
+  line-height: 1.5;
 }
 
 .final-options {
+  margin-top: 2rem;
 
-    margin-top: 2rem;
+  display: grid;
 
-    display: grid;
-
-    gap: 1rem;
+  gap: 1rem;
 }
 
 .final-option {
+  width: 100%;
 
-    width: 100%;
+  padding: 1rem 1.2rem;
 
-    padding: 1rem 1.2rem;
+  text-align: left;
 
-    text-align: left;
+  border-radius: 14px;
 
-    border-radius: 14px;
+  border: 1px solid var(--border);
 
-    border:
-        1px solid var(--border);
+  background: var(--surface-2);
 
-    background: var(--surface-2);
+  color: var(--text);
 
-    color: var(--text);
+  cursor: pointer;
 
-    cursor: pointer;
-
-    transition: var(--transition);
+  transition: var(--transition);
 }
 
 .final-option:hover {
+  background: var(--surface-1);
 
-    background: var(--surface-1);
-
-    transform:
-        translateX(6px);
+  transform: translateX(6px);
 }
 
 .final-option.correct {
+  background: rgba(16, 185, 129, 0.18);
 
-    background:
-        rgba(16,185,129,0.18);
-
-    border:
-        1px solid rgba(16,185,129,0.4);
+  border: 1px solid rgba(16, 185, 129, 0.4);
 }
 
 .final-option.incorrect {
+  background: rgba(239, 68, 68, 0.18);
 
-    background:
-        rgba(239,68,68,0.18);
-
-    border:
-        1px solid rgba(239,68,68,0.4);
+  border: 1px solid rgba(239, 68, 68, 0.4);
 }
 
 .final-next {
-
-    margin-top: 2rem;
+  margin-top: 2rem;
 }
-
 
 /* ==================================================
    35. RESULTS SCREEN
 ================================================== */
 
 .results-screen {
+  display: none;
 
-    display: none;
+  text-align: center;
 
-    text-align: center;
-
-    padding: 3rem 2rem;
+  padding: 3rem 2rem;
 }
 
 .results-screen.active {
-
-    display: block;
+  display: block;
 }
 
 .results-icon {
+  font-size: 4rem;
 
-    font-size: 4rem;
-
-    margin-bottom: 1rem;
+  margin-bottom: 1rem;
 }
 
 .results-title {
-
-    margin-bottom: 1rem;
+  margin-bottom: 1rem;
 }
 
 .results-score {
+  font-size: clamp(2rem, 5vw, 4rem);
 
-    font-size: clamp(2rem, 5vw, 4rem);
+  font-weight: 800;
 
-    font-weight: 800;
+  color: var(--primary);
 
-    color: var(--primary);
-
-    margin-bottom: 1rem;
+  margin-bottom: 1rem;
 }
 
 .results-details {
+  display: grid;
 
-    display: grid;
+  grid-template-columns: repeat(3, 1fr);
 
-    grid-template-columns:
-        repeat(3, 1fr);
+  gap: 1rem;
 
-    gap: 1rem;
-
-    margin-top: 2rem;
+  margin-top: 2rem;
 }
 
 .result-stat {
+  padding: 1.5rem;
 
-    padding: 1.5rem;
+  border-radius: var(--radius-md);
 
-    border-radius: var(--radius-md);
-
-    background:
-        rgba(255,255,255,0.05);
+  background: rgba(255, 255, 255, 0.05);
 }
 
 .result-stat h3 {
+  color: var(--primary);
 
-    color: var(--primary);
-
-    margin-bottom: 0.5rem;
+  margin-bottom: 0.5rem;
 }
 
 .result-stat p {
-
-    font-size: 0.95rem;
+  font-size: 0.95rem;
 }
-
 
 /* ==================================================
    36. PERFORMANCE MESSAGES
 ================================================== */
 
 .performance-message {
+  margin-top: 2rem;
 
-    margin-top: 2rem;
+  padding: 1.5rem;
 
-    padding: 1.5rem;
+  border-radius: var(--radius-md);
 
-    border-radius: var(--radius-md);
+  font-weight: 700;
 
-    font-weight: 700;
-
-    font-size: 1.2rem;
+  font-size: 1.2rem;
 }
 
 .performance-excellent {
+  color: #10b981;
 
-    color: #10b981;
+  background: rgba(16, 185, 129, 0.15);
 
-    background:
-        rgba(16,185,129,0.15);
-
-    border:
-        1px solid rgba(16,185,129,0.25);
+  border: 1px solid rgba(16, 185, 129, 0.25);
 }
 
 .performance-good {
+  color: #f7df1e;
 
-    color: #f7df1e;
+  background: rgba(247, 223, 30, 0.12);
 
-    background:
-        rgba(247,223,30,0.12);
-
-    border:
-        1px solid rgba(247,223,30,0.25);
+  border: 1px solid rgba(247, 223, 30, 0.25);
 }
 
 .performance-improve {
+  color: #ef4444;
 
-    color: #ef4444;
+  background: rgba(239, 68, 68, 0.12);
 
-    background:
-        rgba(239,68,68,0.12);
-
-    border:
-        1px solid rgba(239,68,68,0.25);
+  border: 1px solid rgba(239, 68, 68, 0.25);
 }
-
 
 /* ==================================================
    37. CERTIFICATE SECTION
 ================================================== */
 
 .certificate-section {
+  margin-top: 4rem;
 
-    margin-top: 4rem;
-
-    display: none;
+  display: none;
 }
 
 .certificate-section.show {
-
-    display: block;
+  display: block;
 }
 
 .certificate-card {
+  max-width: 900px;
 
-    max-width: 900px;
+  margin: 0 auto;
 
-    margin: 0 auto;
+  padding: 4rem 3rem;
 
-    padding: 4rem 3rem;
+  text-align: center;
 
-    text-align: center;
+  border-radius: var(--radius-lg);
 
-    border-radius: var(--radius-lg);
+  position: relative;
 
-    position: relative;
-
-    overflow: hidden;
+  overflow: hidden;
 }
 
 .certificate-card::before {
+  content: "";
 
-    content: "";
+  position: absolute;
 
-    position: absolute;
+  inset: 0;
 
-    inset: 0;
+  background: radial-gradient(
+    circle,
+    rgba(247, 223, 30, 0.12),
+    transparent 70%
+  );
 
-    background:
-        radial-gradient(
-            circle,
-            rgba(247,223,30,0.12),
-            transparent 70%
-        );
-
-    pointer-events: none;
+  pointer-events: none;
 }
 
 .certificate-title {
+  font-size: clamp(2rem, 4vw, 3rem);
 
-    font-size:
-        clamp(2rem, 4vw, 3rem);
-
-    margin-bottom: 1rem;
+  margin-bottom: 1rem;
 }
 
 .certificate-subtitle {
-
-    margin-bottom: 2rem;
+  margin-bottom: 2rem;
 }
 
 .student-input {
+  max-width: 450px;
 
-    max-width: 450px;
+  margin: 0 auto 2rem;
 
-    margin: 0 auto 2rem;
+  display: flex;
 
-    display: flex;
+  gap: 1rem;
 
-    gap: 1rem;
-
-    flex-wrap: wrap;
+  flex-wrap: wrap;
 }
 
 .student-input input {
+  flex: 1;
 
-    flex: 1;
+  min-width: 220px;
 
-    min-width: 220px;
+  padding: 1rem;
 
-    padding: 1rem;
+  border-radius: 12px;
 
-    border-radius: 12px;
+  border: 1px solid var(--input-border);
 
-    border:
-        1px solid var(--input-border);
+  background: var(--input-bg);
 
-    background: var(--input-bg);
-
-    color: var(--text);
+  color: var(--text);
 }
 
 .certificate-preview {
+  margin-top: 2rem;
 
-    margin-top: 2rem;
+  padding: 3rem 2rem;
 
-    padding: 3rem 2rem;
+  border-radius: var(--radius-lg);
 
-    border-radius: var(--radius-lg);
+  border: 2px solid rgba(247, 223, 30, 0.25);
 
-    border:
-        2px solid rgba(247,223,30,0.25);
-
-    background:
-        var(--surface-2);
+  background: var(--surface-2);
 }
-
 
 /* ==================================================
    38. COMPLETION BADGE
 ================================================== */
 
 .completion-badge {
+  width: 120px;
+  height: 120px;
 
-    width: 120px;
-    height: 120px;
+  margin: 2rem auto;
 
-    margin: 2rem auto;
+  border-radius: 50%;
 
-    border-radius: 50%;
+  display: flex;
 
-    display: flex;
+  align-items: center;
+  justify-content: center;
 
-    align-items: center;
-    justify-content: center;
+  background: linear-gradient(135deg, var(--primary), #ffd700);
 
-    background:
-        linear-gradient(
-            135deg,
-            var(--primary),
-            #ffd700
-        );
+  color: #000;
 
-    color: #000;
+  font-size: 3rem;
 
-    font-size: 3rem;
+  font-weight: 800;
 
-    font-weight: 800;
-
-    box-shadow:
-        0 20px 50px rgba(247,223,30,0.3);
+  box-shadow: 0 20px 50px rgba(247, 223, 30, 0.3);
 }
 
 .certificate-name {
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
 
-    font-size:
-        clamp(1.5rem, 3vw, 2.5rem);
+  color: var(--text);
 
-    color: var(--text);
-
-    margin: 1rem 0;
+  margin: 1rem 0;
 }
 
 .certificate-percentage {
+  color: var(--primary);
 
-    color: var(--primary);
+  font-size: 1.4rem;
 
-    font-size: 1.4rem;
-
-    font-weight: 700;
+  font-weight: 700;
 }
-
 
 /* ==================================================
    39. DARK MODE ENHANCEMENTS
 ================================================== */
 
 body.dark-mode .navbar {
-
-    background:
-        rgba(2,6,23,0.85);
+  background: rgba(2, 6, 23, 0.85);
 }
 
 body.dark-mode .glass {
-
-    box-shadow:
-        0 20px 40px rgba(0,0,0,0.4);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
 }
 
 body.dark-mode .tool-input,
 body.dark-mode .student-input input {
-
-    background:
-        rgba(255,255,255,0.04);
+  background: rgba(255, 255, 255, 0.04);
 }
 
 body.dark-mode .code-block {
-
-    background:
-        rgba(0,0,0,0.5);
+  background: rgba(0, 0, 0, 0.5);
 }
 
 body.dark-mode .feature-card,
 body.dark-mode .visual-card,
 body.dark-mode .real-card,
 body.dark-mode .theory-card {
-
-    background:
-        rgba(255,255,255,0.04);
+  background: rgba(255, 255, 255, 0.04);
 }
-
 
 /* ==================================================
    40. SCROLL REVEAL ANIMATIONS
 ================================================== */
 
 .reveal {
+  opacity: 0;
 
-    opacity: 0;
+  transform: translateY(40px);
 
-    transform:
-        translateY(40px);
-
-    transition:
-        all 0.8s ease;
+  transition: all 0.8s ease;
 }
 
 .reveal.active {
+  opacity: 1;
 
-    opacity: 1;
-
-    transform:
-        translateY(0);
+  transform: translateY(0);
 }
 
 .reveal-left {
+  opacity: 0;
 
-    opacity: 0;
+  transform: translateX(-50px);
 
-    transform:
-        translateX(-50px);
-
-    transition:
-        all 0.8s ease;
+  transition: all 0.8s ease;
 }
 
 .reveal-left.active {
+  opacity: 1;
 
-    opacity: 1;
-
-    transform:
-        translateX(0);
+  transform: translateX(0);
 }
 
 .reveal-right {
+  opacity: 0;
 
-    opacity: 0;
+  transform: translateX(50px);
 
-    transform:
-        translateX(50px);
-
-    transition:
-        all 0.8s ease;
+  transition: all 0.8s ease;
 }
 
 .reveal-right.active {
+  opacity: 1;
 
-    opacity: 1;
-
-    transform:
-        translateX(0);
+  transform: translateX(0);
 }
-
 
 /* ==================================================
    41. UTILITY CLASSES
 ================================================== */
 
 .hidden {
-    display: none;
+  display: none;
 }
 
 .show {
-    display: block;
+  display: block;
 }
 
 .flex-center {
+  display: flex;
 
-    display: flex;
+  justify-content: center;
 
-    justify-content: center;
-
-    align-items: center;
+  align-items: center;
 }
 
 .grid-center {
+  display: grid;
 
-    display: grid;
-
-    place-items: center;
+  place-items: center;
 }
 
-.mt-1 { margin-top: 1rem; }
-.mt-2 { margin-top: 2rem; }
-.mt-3 { margin-top: 3rem; }
-.mt-4 { margin-top: 4rem; }
+.mt-1 {
+  margin-top: 1rem;
+}
+.mt-2 {
+  margin-top: 2rem;
+}
+.mt-3 {
+  margin-top: 3rem;
+}
+.mt-4 {
+  margin-top: 4rem;
+}
 
-.mb-1 { margin-bottom: 1rem; }
-.mb-2 { margin-bottom: 2rem; }
-.mb-3 { margin-bottom: 3rem; }
-.mb-4 { margin-bottom: 4rem; }
+.mb-1 {
+  margin-bottom: 1rem;
+}
+.mb-2 {
+  margin-bottom: 2rem;
+}
+.mb-3 {
+  margin-bottom: 3rem;
+}
+.mb-4 {
+  margin-bottom: 4rem;
+}
 
 .w-100 {
-    width: 100%;
+  width: 100%;
 }
 
 .text-primary {
-    color: var(--primary);
+  color: var(--primary);
 }
 
 .text-success {
-    color: var(--success);
+  color: var(--success);
 }
 
 .text-danger {
-    color: var(--danger);
+  color: var(--danger);
 }
-
 
 /* ==================================================
    42. FINAL RESPONSIVE RULES
 ================================================== */
 
 @media (max-width: 992px) {
+  .results-details {
+    grid-template-columns: 1fr;
+  }
 
-    .results-details {
-
-        grid-template-columns: 1fr;
-    }
-
-    .certificate-card {
-
-        padding: 3rem 2rem;
-    }
+  .certificate-card {
+    padding: 3rem 2rem;
+  }
 }
 
 @media (max-width: 768px) {
+  .quiz-meta {
+    flex-direction: column;
 
-    .quiz-meta {
+    align-items: flex-start;
+  }
 
-        flex-direction: column;
+  .student-input {
+    flex-direction: column;
+  }
 
-        align-items: flex-start;
-    }
+  .completion-badge {
+    width: 100px;
+    height: 100px;
 
-    .student-input {
+    font-size: 2.5rem;
+  }
 
-        flex-direction: column;
-    }
-
-    .completion-badge {
-
-        width: 100px;
-        height: 100px;
-
-        font-size: 2.5rem;
-    }
-
-    .certificate-preview {
-
-        padding: 2rem 1rem;
-    }
+  .certificate-preview {
+    padding: 2rem 1rem;
+  }
 }
 
 @media (max-width: 480px) {
+  .final-quiz-container {
+    padding: 1.5rem;
+  }
 
-    .final-quiz-container {
+  .results-score {
+    font-size: 2.5rem;
+  }
 
-        padding: 1.5rem;
-    }
+  .certificate-card {
+    padding: 2rem 1rem;
+  }
 
-    .results-score {
+  .completion-badge {
+    width: 80px;
+    height: 80px;
 
-        font-size: 2.5rem;
-    }
-
-    .certificate-card {
-
-        padding: 2rem 1rem;
-    }
-
-    .completion-badge {
-
-        width: 80px;
-        height: 80px;
-
-        font-size: 2rem;
-    }
+    font-size: 2rem;
+  }
 }
 
 /* ==================================================
