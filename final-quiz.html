@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Assessment | JavaScript Learning Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body class="page-final-quiz">
+
+    <!-- ==========================================
+         ANIMATED BACKGROUND BLOBS
+    =========================================== -->
+
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- ==========================================
+         NAVBAR
+    =========================================== -->
+
+    <header class="navbar glass">
+
+        <div class="logo">
+            JavaScript Learning Hub
+        </div>
+
+        <nav class="nav-links">
+
+            <a href="index.html">Home</a>
+            <a href="variables.html">Variables</a>
+            <a href="datatypes.html">Data Types</a>
+            <a href="operators.html">Operators</a>
+            <a href="conditionals.html">Conditionals</a>
+            <a href="loops.html">Loops</a>
+            <a href="functions.html">Functions</a>
+            <a href="final-quiz.html" class="active">
+                Final Quiz
+            </a>
+
+        </nav>
+
+        <div class="nav-actions">
+
+            <span id="navProgress">
+                0%
+            </span>
+
+            <button
+                id="themeToggle"
+                class="btn btn-secondary">
+
+                🌙
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- ==========================================
+         HERO SECTION
+    =========================================== -->
+
+    <section class="topic-hero">
+
+        <div class="topic-content reveal-left">
+
+            <span class="hero-badge">
+                Final Assessment
+            </span>
+
+            <h1>
+                JavaScript Fundamentals Certification Exam
+            </h1>
+
+            <p>
+                Test everything you've learned about Variables,
+                Data Types, Operators, Conditionals, Loops,
+                and Functions.
+            </p>
+
+            <div class="hero-stats">
+
+                <div class="stat-card glass">
+                    <h3>20</h3>
+                    <p>Questions</p>
+                </div>
+
+                <div class="stat-card glass">
+                    <h3>6</h3>
+                    <p>Topics</p>
+                </div>
+
+                <div class="stat-card glass">
+                    <h3>1</h3>
+                    <p>Certificate</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="topic-illustration glass reveal-right">
+
+            <div class="topic-diagram">
+                🏆
+            </div>
+
+            <h3>
+                Final Challenge
+            </h3>
+
+            <p>
+                Complete the assessment and earn your certificate.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         QUIZ OVERVIEW
+    =========================================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <h2>
+                Assessment Overview
+            </h2>
+
+            <p>
+                The final assessment covers all major concepts.
+            </p>
+
+        </div>
+
+        <div class="features-grid">
+
+            <div class="feature-card glass">
+
+                <h3>
+                    <span class="topic-icon">💡</span> Variables
+                </h3>
+
+                <p>
+                    4 Questions <br>
+                    <span class="topic-description">
+                        Learn how to declare, assign, and use variables.
+                    </span>
+                </p>
+            </div>
+
+            <div class="feature-card glass">
+
+                <h3>
+                    <span class="topic-icon">📊</span> Data Types
+                </h3>
+
+                <p>
+                    4 Questions <br>
+                    <span class="topic-description">
+                        Understand numbers, strings, booleans, and more.
+                    </span>
+                </p>
+            </div>
+
+            <div class="feature-card glass">
+
+                <h3>
+                    <span class="topic-icon">➕</span> Operators
+                </h3>
+
+                <p>
+                    3 Questions <br>
+                    <span class="topic-description">
+                        Explore arithmetic, assignment, and comparison operators.
+                    </span>
+                </p>
+            </div>
+
+            <div class="feature-card glass">
+
+                <h3>
+                    <span class="topic-icon">🌿</span> Conditionals
+                </h3>
+
+                <p>
+                    3 Questions <br>
+                    <span class="topic-description">
+                        Control flow with if/else statements.
+                    </span>
+                </p>
+            </div>
+
+            <div class="feature-card glass">
+
+                <h3>
+                    <span class="topic-icon">🔄</span> Loops
+                </h3>
+
+                <p>
+                    3 Questions <br>
+                    <span class="topic-description">
+                        Automate repetitive tasks with for and while loops.
+                    </span>
+                </p>
+            </div>
+
+            <div class="feature-card glass">
+
+                <h3>
+                    <span class="topic-icon">⚙️</span> Functions
+                </h3>
+
+                <p>
+                    3 Questions <br>
+                    <span class="topic-description">
+                        Write reusable code blocks for better organization.
+                    </span>
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         FINAL QUIZ SECTION
+    =========================================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <h2>
+                Start Assessment
+            </h2>
+
+            <p>
+                Answer one question at a time.
+            </p>
+
+        </div>
+
+        <!-- Quiz Engine Target -->
+
+        <div id="finalQuizContainer"></div>
+
+        <!-- Results Injected Here -->
+
+        <div id="finalResults"></div>
+
+    </section>
+
+
+    <!-- ==========================================
+         CERTIFICATE SECTION
+    =========================================== -->
+
+    <section
+        id="certificateSection"
+        class="section certificate-section">
+
+        <div class="section-title">
+
+            <h2>
+                Generate Your Certificate
+            </h2>
+
+            <p>
+                Enter your name to create your certificate.
+            </p>
+
+        </div>
+
+        <div class="certificate-generator glass">
+
+            <div class="certificate-form">
+
+                <label for="studentName">
+                    Student Name
+                </label>
+
+                <input
+                    type="text"
+                    id="studentName"
+                    class="tool-input"
+                    placeholder="Enter your full name">
+
+                <button
+                    id="certificateBtn"
+                    class="btn btn-primary">
+
+                    Generate Certificate
+
+                </button>
+
+            </div>
+
+            <div
+                id="certificatePreview"
+                class="certificate-preview-area">
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         PERFORMANCE GUIDE
+    =========================================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <h2>
+                Performance Levels
+            </h2>
+
+        </div>
+
+        <div class="features-grid">
+
+            <div class="feature-card glass">
+
+                <h3>
+                    Excellent
+                </h3>
+
+                <p>
+                    90% - 100%
+                </p>
+
+                <span class="badge-success">
+                    Outstanding Mastery
+                </span>
+
+            </div>
+
+            <div class="feature-card glass">
+
+                <h3>
+                    Good Job
+                </h3>
+
+                <p>
+                    70% - 89%
+                </p>
+
+                <span class="badge-info">
+                    Strong Understanding
+                </span>
+
+            </div>
+
+            <div class="feature-card glass">
+
+                <h3>
+                    Needs Improvement
+                </h3>
+
+                <p>
+                    Below 70%
+                </p>
+
+                <span class="badge-danger">
+                    Keep Practicing
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         LEARNING JOURNEY COMPLETE
+    =========================================== -->
+
+    <section class="section">
+
+        <div class="next-card glass">
+
+            <h2>
+                🎉 Congratulations!
+            </h2>
+
+            <p>
+                Completing this assessment demonstrates
+                your understanding of JavaScript fundamentals.
+                Continue building projects to strengthen your skills.
+            </p>
+
+            <a
+                href="index.html"
+                class="btn btn-primary">
+
+                Return Home
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         FOOTER
+    =========================================== -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <h3>
+                JavaScript Learning Hub
+            </h3>
+
+            <p>
+                Interactive learning platform designed
+                to help beginners master JavaScript
+                fundamentals through lessons, tools,
+                quizzes, and assessments.
+            </p>
+
+            <div class="footer-links">
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="variables.html">
+                    Variables
+                </a>
+
+                <a href="datatypes.html">
+                    Data Types
+                </a>
+
+                <a href="operators.html">
+                    Operators
+                </a>
+
+                <a href="conditionals.html">
+                    Conditionals
+                </a>
+
+                <a href="loops.html">
+                    Loops
+                </a>
+
+                <a href="functions.html">
+                    Functions
+                </a>
+
+                <a href="final-quiz.html">
+                    Final Quiz
+                </a>
+
+            </div>
+
+            <p class="copyright">
+                © 2026 JavaScript Learning Hub.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operators | JavaScript Learning Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body data-quiz="operators">
+
+    <!-- Animated Background -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <header class="navbar glass">
+
+        <div class="logo">
+            JavaScript Learning Hub
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="variables.html">Variables</a>
+            <a href="datatypes.html">Data Types</a>
+            <a href="operators.html">Operators</a>
+            <a href="conditionals.html">Conditionals</a>
+            <a href="loops.html">Loops</a>
+            <a href="functions.html">Functions</a>
+            <a href="final-quiz.html">Final Quiz</a>
+        </nav>
+
+        <div class="nav-actions">
+
+            <span id="navProgress">0%</span>
+
+            <button
+                id="themeToggle"
+                class="btn btn-secondary">
+
+                🌙
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         HERO SECTION
+    ========================== -->
+
+    <section class="topic-hero">
+
+        <div class="topic-content reveal-left">
+
+            <span class="hero-badge">
+                JavaScript Fundamentals
+            </span>
+
+            <h1>
+                Understanding Operators
+            </h1>
+
+            <p>
+                Operators are special symbols that perform actions
+                on values and variables. They allow JavaScript to
+                perform calculations, assign values, and compare data.
+            </p>
+
+            <a href="#practice" class="btn btn-primary">
+                Try Interactive Tool
+            </a>
+
+        </div>
+
+        <div class="topic-illustration glass reveal-right">
+
+            <div class="topic-diagram">
+                + &nbsp; − &nbsp; × &nbsp; ÷
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         THEORY SECTION
+    ========================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <h2>
+                What Are Operators?
+            </h2>
+
+            <p>
+                Operators perform operations on values and variables.
+            </p>
+
+        </div>
+
+        <div class="theory-grid">
+
+            <div class="theory-card glass reveal">
+
+                <h3>
+                    Arithmetic Operators
+                </h3>
+
+                <p>
+                    Used for mathematical calculations.
+                </p>
+
+                <ul>
+                    <li>+</li>
+                    <li>-</li>
+                    <li>*</li>
+                    <li>/</li>
+                </ul>
+
+            </div>
+
+            <div class="theory-card glass reveal">
+
+                <h3>
+                    Assignment Operators
+                </h3>
+
+                <p>
+                    Used to assign values to variables.
+                </p>
+
+                <ul>
+                    <li>=</li>
+                    <li>+=</li>
+                    <li>-=</li>
+                    <li>*=</li>
+                </ul>
+
+            </div>
+
+            <div class="theory-card glass reveal">
+
+                <h3>
+                    Comparison Operators
+                </h3>
+
+                <p>
+                    Compare two values and return true or false.
+                </p>
+
+                <ul>
+                    <li>==</li>
+                    <li>===</li>
+                    <li>&gt;</li>
+                    <li>&lt;</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         VISUAL EXPLANATION
+    ========================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <h2>
+                Visual Explanation
+            </h2>
+
+            <p>
+                Different categories of operators.
+            </p>
+
+        </div>
+
+        <div class="visual-grid">
+
+            <div class="visual-card glass reveal">
+
+                <div class="visual-icon">
+                    ➕
+                </div>
+
+                <h3>
+                    Arithmetic
+                </h3>
+
+                <p>
+                    Perform calculations.
+                </p>
+
+            </div>
+
+            <div class="visual-card glass reveal">
+
+                <div class="visual-icon">
+                    📝
+                </div>
+
+                <h3>
+                    Assignment
+                </h3>
+
+                <p>
+                    Store and update values.
+                </p>
+
+            </div>
+
+            <div class="visual-card glass reveal">
+
+                <div class="visual-icon">
+                    ⚖️
+                </div>
+
+                <h3>
+                    Comparison
+                </h3>
+
+                <p>
+                    Compare values and conditions.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CODE EXAMPLES
+    ========================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <h2>
+                Code Examples
+            </h2>
+
+        </div>
+
+        <div class="code-grid">
+
+            <div class="code-card glass">
+
+                <div class="code-header">
+                    Arithmetic Example
+                </div>
+
+                <div class="code-block">
+<pre><code>
+let a = 10;
+let b = 5;
+
+console.log(a + b);
+console.log(a - b);
+console.log(a * b);
+console.log(a / b);
+</code></pre>
+                </div>
+
+            </div>
+
+            <div class="code-card glass">
+
+                <div class="code-header">
+                    Assignment Example
+                </div>
+
+                <div class="code-block">
+<pre><code>
+let score = 10;
+
+score += 5;
+
+console.log(score);
+</code></pre>
+                </div>
+
+            </div>
+
+            <div class="code-card glass">
+
+                <div class="code-header">
+                    Comparison Example
+                </div>
+
+                <div class="code-block">
+<pre><code>
+let age = 18;
+
+console.log(age > 16);
+
+console.log(age == 18);
+</code></pre>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         INTERACTIVE TOOL
+    ========================== -->
+
+    <section
+        id="practice"
+        class="section">
+
+        <div class="section-title">
+
+            <h2>
+                Mini Calculator
+            </h2>
+
+            <p>
+                Use operators to perform calculations.
+            </p>
+
+        </div>
+
+        <div class="tool-card glass">
+
+            <h3>
+                Calculator
+            </h3>
+
+            <p class="tool-description">
+                Enter two numbers and choose an operation.
+            </p>
+
+            <div class="tool-form">
+
+                <input
+                    type="number"
+                    id="num1"
+                    class="tool-input"
+                    placeholder="Number 1">
+
+                <input
+                    type="number"
+                    id="num2"
+                    class="tool-input"
+                    placeholder="Number 2">
+
+            </div>
+
+            <div class="calculator-buttons">
+
+                <button
+                    class="tool-button"
+                    onclick="calculate('add')">
+
+                    Add
+
+                </button>
+
+                <button
+                    class="tool-button"
+                    onclick="calculate('subtract')">
+
+                    Subtract
+
+                </button>
+
+                <button
+                    class="tool-button"
+                    onclick="calculate('multiply')">
+
+                    Multiply
+
+                </button>
+
+                <button
+                    class="tool-button"
+                    onclick="calculate('divide')">
+
+                    Divide
+
+                </button>
+
+            </div>
+
+            <div id="calculatorOutput"></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         REAL WORLD EXAMPLES
+    ========================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <h2>
+                Real World Uses
+            </h2>
+
+        </div>
+
+        <div class="real-grid">
+
+            <div class="real-card glass">
+
+                <h3>
+                    Banking Systems
+                </h3>
+
+                <p>
+                    Calculate balances, interest,
+                    and transactions.
+                </p>
+
+            </div>
+
+            <div class="real-card glass">
+
+                <h3>
+                    E-Commerce
+                </h3>
+
+                <p>
+                    Calculate totals, discounts,
+                    and taxes.
+                </p>
+
+            </div>
+
+            <div class="real-card glass">
+
+                <h3>
+                    Analytics
+                </h3>
+
+                <p>
+                    Compare data and generate reports.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         MINI QUIZ
+    ========================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <h2>
+                Mini Quiz
+            </h2>
+
+            <p>
+                Test your understanding of operators.
+            </p>
+
+        </div>
+
+        <div id="quizContainer"></div>
+
+    </section>
+
+
+    <!-- =========================
+         NEXT LESSON
+    ========================== -->
+
+    <section class="section">
+
+        <div class="next-card glass">
+
+            <h2>
+                Ready for the Next Topic?
+            </h2>
+
+            <p>
+                Learn how JavaScript makes decisions
+                using conditionals.
+            </p>
+
+            <a
+                href="conditionals.html"
+                class="btn btn-primary">
+
+                Go To Conditionals →
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <h3>
+                JavaScript Learning Hub
+            </h3>
+
+            <p>
+                Learn JavaScript fundamentals through
+                interactive lessons, coding examples,
+                quizzes, and projects.
+            </p>
+
+            <div class="footer-links">
+
+                <a href="index.html">Home</a>
+                <a href="variables.html">Variables</a>
+                <a href="datatypes.html">Data Types</a>
+                <a href="operators.html">Operators</a>
+                <a href="conditionals.html">Conditionals</a>
+                <a href="loops.html">Loops</a>
+                <a href="functions.html">Functions</a>
+                <a href="final-quiz.html">Final Quiz</a>
+
+            </div>
+
+            <p class="copyright">
+                © 2026 JavaScript Learning Hub.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

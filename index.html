@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Learning Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- Animated Background -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+        <div class="logo">
+            <span>⚡</span> JavaScript Learning Hub
+        </div>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="variables.html">Variables</a></li>
+                <li><a href="datatypes.html">Data Types</a></li>
+                <li><a href="operators.html">Operators</a></li>
+                <li><a href="conditionals.html">Conditionals</a></li>
+                <li><a href="loops.html">Loops</a></li>
+                <li><a href="functions.html">Functions</a></li>
+                <li><a href="final-quiz.html">Final Quiz</a></li>
+            </ul>
+        </nav>
+
+        <div class="nav-actions">
+            <button id="themeToggle" class="theme-btn">
+                🌙
+            </button>
+
+            <div class="progress-mini">
+                <span id="navProgress">0%</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="hero-content fade-in">
+
+            <div class="hero-badge">
+                🚀 Interactive JavaScript Learning Platform
+            </div>
+
+            <h1>
+                Master
+                <span class="highlight">
+                    JavaScript Fundamentals
+                </span>
+            </h1>
+
+            <p>
+                Learn JavaScript step-by-step through interactive lessons,
+                quizzes, hands-on practice tools, and a professional
+                final assessment designed for beginners.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="variables.html" class="btn primary-btn">
+                    Start Learning →
+                </a>
+
+                <a href="#roadmap" class="btn secondary-btn">
+                    View Roadmap
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-card glass">
+
+            <h3>Learning Journey</h3>
+
+            <div class="journey-list">
+
+                <div class="journey-item">✓ Variables</div>
+                <div class="journey-item">✓ Data Types</div>
+                <div class="journey-item">✓ Operators</div>
+                <div class="journey-item">✓ Conditionals</div>
+                <div class="journey-item">✓ Loops</div>
+                <div class="journey-item">✓ Functions</div>
+                <div class="journey-item">🏆 Final Quiz</div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+
+    <section class="section about">
+
+        <div class="section-title">
+            <h2>What is JavaScript?</h2>
+            <p>Understanding the language that powers the modern web.</p>
+        </div>
+
+        <div class="about-grid">
+
+            <div class="glass card slide-up">
+
+                <h3>💡 What is JavaScript?</h3>
+
+                <p>
+                    JavaScript is a programming language used to create
+                    interactive and dynamic websites. It enables web pages
+                    to respond to user actions, validate forms, update content,
+                    create animations, and much more.
+                </p>
+
+            </div>
+
+            <div class="glass card slide-up">
+
+                <h3>🌎 Why Developers Use It</h3>
+
+                <p>
+                    JavaScript is one of the most widely used programming
+                    languages in the world. Every modern web application
+                    relies on JavaScript to deliver engaging user experiences.
+                </p>
+
+            </div>
+
+            <div class="glass card slide-up">
+
+                <h3>🚀 Career Benefits</h3>
+
+                <p>
+                    Learning JavaScript opens opportunities in frontend
+                    development, full-stack development, web applications,
+                    mobile applications, and software engineering careers.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= ROADMAP ================= -->
+
+    <section class="section roadmap" id="roadmap">
+
+        <div class="section-title">
+
+            <h2>Learning Roadmap</h2>
+
+            <p>
+                Follow this structured path to master JavaScript fundamentals.
+            </p>
+
+        </div>
+
+        <div class="roadmap-container">
+
+            <a href="variables.html" class="roadmap-card glass">
+                <span>01</span>
+                <h3>Variables</h3>
+                <p>Store and manage data</p>
+            </a>
+
+            <a href="datatypes.html" class="roadmap-card glass">
+                <span>02</span>
+                <h3>Data Types</h3>
+                <p>Understand values</p>
+            </a>
+
+            <a href="operators.html" class="roadmap-card glass">
+                <span>03</span>
+                <h3>Operators</h3>
+                <p>Perform calculations</p>
+            </a>
+
+            <a href="conditionals.html" class="roadmap-card glass">
+                <span>04</span>
+                <h3>Conditionals</h3>
+                <p>Make decisions</p>
+            </a>
+
+            <a href="loops.html" class="roadmap-card glass">
+                <span>05</span>
+                <h3>Loops</h3>
+                <p>Repeat tasks efficiently</p>
+            </a>
+
+            <a href="functions.html" class="roadmap-card glass">
+                <span>06</span>
+                <h3>Functions</h3>
+                <p>Reusable code blocks</p>
+            </a>
+
+            <a href="final-quiz.html" class="roadmap-card glass">
+                <span>07</span>
+                <h3>Final Quiz</h3>
+                <p>Test your knowledge</p>
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FEATURES ================= -->
+
+    <section class="section features">
+
+        <div class="section-title">
+
+            <h2>Platform Features</h2>
+
+            <p>
+                Everything you need to learn JavaScript effectively.
+            </p>
+
+        </div>
+
+        <div class="feature-grid">
+
+            <div class="feature-card glass">
+                <div class="feature-icon">📚</div>
+                <h3>Interactive Lessons</h3>
+                <p>
+                    Learn through structured explanations and examples.
+                </p>
+            </div>
+
+            <div class="feature-card glass">
+                <div class="feature-icon">🛠️</div>
+                <h3>Hands-On Practice</h3>
+                <p>
+                    Use interactive tools built with JavaScript.
+                </p>
+            </div>
+
+            <div class="feature-card glass">
+                <div class="feature-icon">❓</div>
+                <h3>Mini Quizzes</h3>
+                <p>
+                    Reinforce learning after every topic.
+                </p>
+            </div>
+
+            <div class="feature-card glass">
+                <div class="feature-icon">🎯</div>
+                <h3>Final Assessment</h3>
+                <p>
+                    Evaluate your complete JavaScript knowledge.
+                </p>
+            </div>
+
+            <div class="feature-card glass">
+                <div class="feature-icon">🏆</div>
+                <h3>Certificate</h3>
+                <p>
+                    Earn a professional completion certificate.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= PROGRESS ================= -->
+
+    <section class="section progress-section">
+
+        <div class="section-title">
+
+            <h2>Your Learning Progress</h2>
+
+            <p>
+                Track your journey through the JavaScript roadmap.
+            </p>
+
+        </div>
+
+        <div class="glass progress-card">
+
+            <div class="progress-header">
+
+                <h3>Course Completion</h3>
+
+                <span id="progressPercentage">
+                    0%
+                </span>
+
+            </div>
+
+            <div class="progress-bar">
+
+                <div class="progress-fill" id="progressFill"></div>
+
+            </div>
+
+            <div class="lesson-progress">
+
+                <div class="lesson-item">
+                    <label>
+                        <input type="checkbox" class="lesson-check">
+                        Variables
+                    </label>
+                </div>
+
+                <div class="lesson-item">
+                    <label>
+                        <input type="checkbox" class="lesson-check">
+                        Data Types
+                    </label>
+                </div>
+
+                <div class="lesson-item">
+                    <label>
+                        <input type="checkbox" class="lesson-check">
+                        Operators
+                    </label>
+                </div>
+
+                <div class="lesson-item">
+                    <label>
+                        <input type="checkbox" class="lesson-check">
+                        Conditionals
+                    </label>
+                </div>
+
+                <div class="lesson-item">
+                    <label>
+                        <input type="checkbox" class="lesson-check">
+                        Loops
+                    </label>
+                </div>
+
+                <div class="lesson-item">
+                    <label>
+                        <input type="checkbox" class="lesson-check">
+                        Functions
+                    </label>
+                </div>
+
+            </div>
+
+            <div class="progress-stats">
+
+                <div class="stat-box">
+                    <h4 id="completedCount">0</h4>
+                    <p>Completed Lessons</p>
+                </div>
+
+                <div class="stat-box">
+                    <h4>6</h4>
+                    <p>Total Lessons</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= CTA ================= -->
+
+    <section class="section cta-section">
+
+        <div class="glass cta-card">
+
+            <h2>
+                Ready to Become a JavaScript Developer?
+            </h2>
+
+            <p>
+                Start your learning journey today and build
+                strong programming fundamentals.
+            </p>
+
+            <a href="variables.html" class="btn primary-btn">
+                Begin with Variables
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <h3>⚡ JavaScript Learning Hub</h3>
+
+            <p>
+                Learn JavaScript fundamentals through interactive lessons,
+                practice tools, quizzes, and assessments.
+            </p>
+
+            <div class="footer-links">
+
+                <a href="variables.html">Variables</a>
+                <a href="datatypes.html">Data Types</a>
+                <a href="operators.html">Operators</a>
+                <a href="conditionals.html">Conditionals</a>
+                <a href="loops.html">Loops</a>
+                <a href="functions.html">Functions</a>
+                <a href="final-quiz.html">Final Quiz</a>
+
+            </div>
+
+            <p class="copyright">
+                © 2026 JavaScript Learning Hub. Built using HTML, CSS & JavaScript.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

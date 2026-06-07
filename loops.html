@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loops | JavaScript Learning Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body data-quiz="loops">
+
+    <!-- Animated Background -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <header class="navbar glass">
+
+        <div class="logo">
+            JavaScript Learning Hub
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="variables.html">Variables</a>
+            <a href="datatypes.html">Data Types</a>
+            <a href="operators.html">Operators</a>
+            <a href="conditionals.html">Conditionals</a>
+            <a href="loops.html">Loops</a>
+            <a href="functions.html">Functions</a>
+            <a href="final-quiz.html">Final Quiz</a>
+        </nav>
+
+        <div class="nav-actions">
+
+            <span id="navProgress">
+                0%
+            </span>
+
+            <button
+                id="themeToggle"
+                class="btn btn-secondary">
+
+                🌙
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         HERO SECTION
+    ========================== -->
+
+    <section class="topic-hero">
+
+        <div class="topic-content reveal-left">
+
+            <span class="hero-badge">
+                JavaScript Fundamentals
+            </span>
+
+            <h1>
+                Understanding Loops
+            </h1>
+
+            <p>
+                Loops allow JavaScript to repeat a block of code
+                multiple times without writing the same statements
+                again and again. They are one of the most powerful
+                tools for automation and efficiency.
+            </p>
+
+            <a href="#practice" class="btn btn-primary">
+                Try Interactive Tool
+            </a>
+
+        </div>
+
+        <div class="topic-illustration glass reveal-right">
+
+            <div class="topic-diagram">
+                for (let i = 1; i <= 5; i++) {
+                <br>
+                &nbsp;&nbsp;console.log(i);
+                <br>
+                }
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         THEORY SECTION
+    ========================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <h2>
+                What Are Loops?
+            </h2>
+
+            <p>
+                Loops repeat instructions until a condition is met.
+            </p>
+
+        </div>
+
+        <div class="theory-grid">
+
+            <div class="theory-card glass reveal">
+
+                <h3>
+                    for Loop
+                </h3>
+
+                <p>
+                    Used when you know how many times
+                    a block should run.
+                </p>
+
+                <ul>
+                    <li>Initialization</li>
+                    <li>Condition</li>
+                    <li>Increment</li>
+                </ul>
+
+            </div>
+
+            <div class="theory-card glass reveal">
+
+                <h3>
+                    while Loop
+                </h3>
+
+                <p>
+                    Repeats while a condition remains true.
+                </p>
+
+                <ul>
+                    <li>Condition checked first</li>
+                    <li>Useful when repetitions are unknown</li>
+                    <li>Can run many times</li>
+                </ul>
+
+            </div>
+
+            <div class="theory-card glass reveal">
+
+                <h3>
+                    Why Loops Matter
+                </h3>
+
+                <p>
+                    Loops eliminate repetitive code and
+                    make programs more efficient.
+                </p>
+
+                <ul>
+                    <li>Automation</li>
+                    <li>Data Processing</li>
+                    <li>Game Logic</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         VISUAL EXPLANATION
+    ========================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <h2>
+                Visual Explanation
+            </h2>
+
+            <p>
+                How loops repeat actions.
+            </p>
+
+        </div>
+
+        <div class="visual-grid">
+
+            <div class="visual-card glass reveal">
+
+                <div class="visual-icon">
+                    ▶️
+                </div>
+
+                <h3>
+                    Start
+                </h3>
+
+                <p>
+                    Loop begins execution.
+                </p>
+
+            </div>
+
+            <div class="visual-card glass reveal">
+
+                <div class="visual-icon">
+                    🔁
+                </div>
+
+                <h3>
+                    Repeat
+                </h3>
+
+                <p>
+                    Code runs multiple times.
+                </p>
+
+            </div>
+
+            <div class="visual-card glass reveal">
+
+                <div class="visual-icon">
+                    🛑
+                </div>
+
+                <h3>
+                    Stop
+                </h3>
+
+                <p>
+                    Loop exits when condition fails.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CODE EXAMPLES
+    ========================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <h2>
+                Code Examples
+            </h2>
+
+        </div>
+
+        <div class="code-grid">
+
+            <div class="code-card glass">
+
+                <div class="code-header">
+                    Basic for Loop
+                </div>
+
+                <div class="code-block">
+<pre><code>
+for(let i = 1; i <= 5; i++){
+
+    console.log(i);
+
+}
+</code></pre>
+                </div>
+
+            </div>
+
+            <div class="code-card glass">
+
+                <div class="code-header">
+                    while Loop
+                </div>
+
+                <div class="code-block">
+<pre><code>
+let i = 1;
+
+while(i <= 5){
+
+    console.log(i);
+
+    i++;
+
+}
+</code></pre>
+                </div>
+
+            </div>
+
+            <div class="code-card glass">
+
+                <div class="code-header">
+                    Multiplication Table
+                </div>
+
+                <div class="code-block">
+<pre><code>
+for(let i = 1; i <= 10; i++){
+
+    console.log(5 * i);
+
+}
+</code></pre>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         INTERACTIVE TOOL
+    ========================== -->
+
+    <section
+        id="practice"
+        class="section">
+
+        <div class="section-title">
+
+            <h2>
+                Multiplication Table Generator
+            </h2>
+
+            <p>
+                Use loops to generate a multiplication table.
+            </p>
+
+        </div>
+
+        <div class="tool-card glass">
+
+            <h3>
+                Generate Table
+            </h3>
+
+            <p class="tool-description">
+                Enter any number below.
+            </p>
+
+            <div class="tool-form">
+
+                <input
+                    type="number"
+                    id="tableInput"
+                    class="tool-input"
+                    placeholder="Enter a number">
+
+                <button
+                    id="tableBtn"
+                    class="tool-button">
+
+                    Generate Table
+
+                </button>
+
+            </div>
+
+            <div id="tableOutput"></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         REAL WORLD EXAMPLES
+    ========================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <h2>
+                Real World Uses
+            </h2>
+
+        </div>
+
+        <div class="real-grid">
+
+            <div class="real-card glass">
+
+                <h3>
+                    Displaying Lists
+                </h3>
+
+                <p>
+                    Loops display products, users,
+                    and search results dynamically.
+                </p>
+
+            </div>
+
+            <div class="real-card glass">
+
+                <h3>
+                    Processing Data
+                </h3>
+
+                <p>
+                    Analyze large datasets efficiently.
+                </p>
+
+            </div>
+
+            <div class="real-card glass">
+
+                <h3>
+                    Game Development
+                </h3>
+
+                <p>
+                    Repeat actions such as rendering
+                    frames and updating scores.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         MINI QUIZ
+    ========================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <h2>
+                Mini Quiz
+            </h2>
+
+            <p>
+                Test your understanding of loops.
+            </p>
+
+        </div>
+
+        <div id="quizContainer"></div>
+
+    </section>
+
+
+    <!-- =========================
+         NEXT LESSON
+    ========================== -->
+
+    <section class="section">
+
+        <div class="next-card glass">
+
+            <h2>
+                Ready for the Next Topic?
+            </h2>
+
+            <p>
+                Continue learning JavaScript functions
+                and discover reusable code blocks.
+            </p>
+
+            <a
+                href="functions.html"
+                class="btn btn-primary">
+
+                Go To Functions →
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <h3>
+                JavaScript Learning Hub
+            </h3>
+
+            <p>
+                Learn JavaScript fundamentals through
+                interactive lessons, coding examples,
+                quizzes, and projects.
+            </p>
+
+            <div class="footer-links">
+
+                <a href="index.html">Home</a>
+                <a href="variables.html">Variables</a>
+                <a href="datatypes.html">Data Types</a>
+                <a href="operators.html">Operators</a>
+                <a href="conditionals.html">Conditionals</a>
+                <a href="loops.html">Loops</a>
+                <a href="functions.html">Functions</a>
+                <a href="final-quiz.html">Final Quiz</a>
+
+            </div>
+
+            <p class="copyright">
+                © 2026 JavaScript Learning Hub.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

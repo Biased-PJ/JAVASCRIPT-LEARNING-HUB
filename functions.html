@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions | JavaScript Learning Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body data-quiz="functions">
+
+    <!-- Animated Background -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <header class="navbar glass">
+
+        <div class="logo">
+            JavaScript Learning Hub
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="variables.html">Variables</a>
+            <a href="datatypes.html">Data Types</a>
+            <a href="operators.html">Operators</a>
+            <a href="conditionals.html">Conditionals</a>
+            <a href="loops.html">Loops</a>
+            <a href="functions.html">Functions</a>
+            <a href="final-quiz.html">Final Quiz</a>
+        </nav>
+
+        <div class="nav-actions">
+            <span id="navProgress">0%</span>
+
+            <button
+                id="themeToggle"
+                class="btn btn-secondary">
+
+                🌙
+
+            </button>
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         HERO SECTION
+    ========================== -->
+
+    <section class="topic-hero">
+
+        <div class="topic-content reveal-left">
+
+            <span class="hero-badge">
+                JavaScript Fundamentals
+            </span>
+
+            <h1>
+                Understanding Functions
+            </h1>
+
+            <p>
+                Functions are reusable blocks of code that perform
+                specific tasks. They help organize programs, reduce
+                repetition, and make applications easier to maintain.
+            </p>
+
+            <a href="#practice" class="btn btn-primary">
+                Try Interactive Tool
+            </a>
+
+        </div>
+
+        <div class="topic-illustration glass reveal-right">
+
+            <div class="topic-diagram">
+                function greet() {
+                <br>
+                &nbsp;&nbsp;return "Hello";
+                <br>
+                }
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         THEORY SECTION
+    ========================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <h2>
+                What Are Functions?
+            </h2>
+
+            <p>
+                Functions let you write code once and use it many times.
+            </p>
+
+        </div>
+
+        <div class="theory-grid">
+
+            <div class="theory-card glass reveal">
+
+                <h3>
+                    Function Declaration
+                </h3>
+
+                <p>
+                    A function is declared using the
+                    <strong>function</strong> keyword.
+                </p>
+
+                <ul>
+                    <li>Reusable code block</li>
+                    <li>Runs when called</li>
+                    <li>Improves organization</li>
+                </ul>
+
+            </div>
+
+            <div class="theory-card glass reveal">
+
+                <h3>
+                    Parameters
+                </h3>
+
+                <p>
+                    Parameters are variables listed inside
+                    the function definition.
+                </p>
+
+                <ul>
+                    <li>Receive input</li>
+                    <li>Make functions flexible</li>
+                    <li>Used inside the function</li>
+                </ul>
+
+            </div>
+
+            <div class="theory-card glass reveal">
+
+                <h3>
+                    Arguments
+                </h3>
+
+                <p>
+                    Arguments are actual values passed to
+                    a function when it is called.
+                </p>
+
+                <ul>
+                    <li>Provide data</li>
+                    <li>Match parameters</li>
+                    <li>Can be different each time</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+        <div class="theory-grid mt-3">
+
+            <div class="theory-card glass reveal">
+
+                <h3>
+                    Return Values
+                </h3>
+
+                <p>
+                    The return keyword sends a value back
+                    from the function.
+                </p>
+
+            </div>
+
+            <div class="theory-card glass reveal">
+
+                <h3>
+                    Why Functions Matter
+                </h3>
+
+                <p>
+                    Functions prevent repeating code and
+                    make large projects manageable.
+                </p>
+
+            </div>
+
+            <div class="theory-card glass reveal">
+
+                <h3>
+                    Real Applications
+                </h3>
+
+                <p>
+                    Websites use functions for validation,
+                    calculations, interactions, and more.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         VISUAL EXPLANATION
+    ========================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <h2>
+                Visual Explanation
+            </h2>
+
+            <p>
+                How functions work.
+            </p>
+
+        </div>
+
+        <div class="visual-grid">
+
+            <div class="visual-card glass reveal">
+
+                <div class="visual-icon">
+                    📥
+                </div>
+
+                <h3>
+                    Input
+                </h3>
+
+                <p>
+                    Parameters receive data.
+                </p>
+
+            </div>
+
+            <div class="visual-card glass reveal">
+
+                <div class="visual-icon">
+                    ⚙️
+                </div>
+
+                <h3>
+                    Process
+                </h3>
+
+                <p>
+                    Function performs an action.
+                </p>
+
+            </div>
+
+            <div class="visual-card glass reveal">
+
+                <div class="visual-icon">
+                    📤
+                </div>
+
+                <h3>
+                    Output
+                </h3>
+
+                <p>
+                    Return sends a result back.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CODE EXAMPLES
+    ========================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <h2>
+                Code Examples
+            </h2>
+
+        </div>
+
+        <div class="code-grid">
+
+            <div class="code-card glass">
+
+                <div class="code-header">
+                    Basic Function
+                </div>
+
+                <div class="code-block">
+<pre><code>
+function greet() {
+    console.log("Hello");
+}
+
+greet();
+</code></pre>
+                </div>
+
+            </div>
+
+            <div class="code-card glass">
+
+                <div class="code-header">
+                    Function with Parameter
+                </div>
+
+                <div class="code-block">
+<pre><code>
+function greet(name) {
+    console.log(name);
+}
+
+greet("Parth");
+</code></pre>
+                </div>
+
+            </div>
+
+            <div class="code-card glass">
+
+                <div class="code-header">
+                    Return Value
+                </div>
+
+                <div class="code-block">
+<pre><code>
+function add(a,b) {
+    return a + b;
+}
+
+let result = add(2,3);
+</code></pre>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         INTERACTIVE TOOL
+    ========================== -->
+
+    <section id="practice" class="section">
+
+        <div class="section-title">
+
+            <h2>
+                Greeting Generator
+            </h2>
+
+            <p>
+                See how functions can return personalized messages.
+            </p>
+
+        </div>
+
+        <div class="tool-card glass">
+
+            <h3>
+                Generate Greeting
+            </h3>
+
+            <p class="tool-description">
+                Enter your name below.
+            </p>
+
+            <div class="tool-form">
+
+                <input
+                    type="text"
+                    id="nameInput"
+                    class="tool-input"
+                    placeholder="Enter your name">
+
+                <button
+                    id="greetBtn"
+                    class="tool-button">
+
+                    Generate Greeting
+
+                </button>
+
+            </div>
+
+            <div id="greetingOutput"></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         REAL WORLD EXAMPLES
+    ========================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <h2>
+                Real World Examples
+            </h2>
+
+        </div>
+
+        <div class="real-grid">
+
+            <div class="real-card glass">
+
+                <h3>
+                    Form Validation
+                </h3>
+
+                <p>
+                    Functions check whether user inputs
+                    are valid before submission.
+                </p>
+
+            </div>
+
+            <div class="real-card glass">
+
+                <h3>
+                    Calculations
+                </h3>
+
+                <p>
+                    Shopping carts use functions to
+                    calculate totals and discounts.
+                </p>
+
+            </div>
+
+            <div class="real-card glass">
+
+                <h3>
+                    User Interfaces
+                </h3>
+
+                <p>
+                    Functions respond to button clicks
+                    and user interactions.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         MINI QUIZ
+    ========================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <h2>
+                Mini Quiz
+            </h2>
+
+            <p>
+                Test your understanding of functions.
+            </p>
+
+        </div>
+
+        <div id="quizContainer"></div>
+
+    </section>
+
+
+    <!-- =========================
+         NEXT LESSON
+    ========================== -->
+
+    <section class="section">
+
+        <div class="next-card glass">
+
+            <h2>
+                Ready for the Final Assessment?
+            </h2>
+
+            <p>
+                You've completed all core JavaScript topics.
+                Take the final quiz and earn your certificate.
+            </p>
+
+            <a
+                href="final-quiz.html"
+                class="btn btn-primary">
+
+                Take Final Quiz →
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <h3>
+                JavaScript Learning Hub
+            </h3>
+
+            <p>
+                Learn JavaScript through interactive lessons,
+                practical tools, quizzes, and assessments.
+            </p>
+
+            <div class="footer-links">
+
+                <a href="index.html">Home</a>
+                <a href="variables.html">Variables</a>
+                <a href="datatypes.html">Data Types</a>
+                <a href="operators.html">Operators</a>
+                <a href="conditionals.html">Conditionals</a>
+                <a href="loops.html">Loops</a>
+                <a href="functions.html">Functions</a>
+                <a href="final-quiz.html">Final Quiz</a>
+
+            </div>
+
+            <p class="copyright">
+                © 2026 JavaScript Learning Hub.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

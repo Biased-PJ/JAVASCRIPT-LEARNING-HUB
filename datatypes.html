@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Types | JavaScript Learning Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body data-quiz="datatypes">
+
+    <!-- Animated Background -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <header class="navbar glass">
+
+        <div class="logo">
+            JavaScript Learning Hub
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="variables.html">Variables</a>
+            <a href="datatypes.html">Data Types</a>
+            <a href="operators.html">Operators</a>
+            <a href="conditionals.html">Conditionals</a>
+            <a href="loops.html">Loops</a>
+            <a href="functions.html">Functions</a>
+            <a href="final-quiz.html">Final Quiz</a>
+        </nav>
+
+        <div class="nav-actions">
+            <span id="navProgress">0%</span>
+
+            <button id="themeToggle" class="btn btn-secondary">
+                🌙
+            </button>
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         HERO SECTION
+    ========================== -->
+
+    <section class="topic-hero">
+
+        <div class="topic-content reveal-left">
+
+            <span class="hero-badge">
+                JavaScript Fundamentals
+            </span>
+
+            <h1>Understanding Data Types</h1>
+
+            <p>
+                Data types define the kind of values that JavaScript can
+                store and manipulate. Understanding data types is essential
+                because every variable in JavaScript holds a specific type
+                of data.
+            </p>
+
+            <a href="#practice" class="btn btn-primary">
+                Try Interactive Tool
+            </a>
+
+        </div>
+
+        <div class="topic-illustration glass reveal-right">
+
+            <div class="topic-diagram">
+                "ABC"<br>
+                123<br>
+                true
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         THEORY SECTION
+    ========================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+            <h2>What Are Data Types?</h2>
+            <p>
+                Data types determine what kind of information a variable stores.
+            </p>
+        </div>
+
+        <div class="theory-grid">
+
+            <div class="theory-card glass reveal">
+
+                <h3>String</h3>
+
+                <p>
+                    A string stores text enclosed in quotation marks.
+                </p>
+
+                <ul>
+                    <li>"Hello World"</li>
+                    <li>'JavaScript'</li>
+                    <li>Stores textual information</li>
+                </ul>
+
+            </div>
+
+            <div class="theory-card glass reveal">
+
+                <h3>Number</h3>
+
+                <p>
+                    Numbers are used for calculations and mathematical operations.
+                </p>
+
+                <ul>
+                    <li>10</li>
+                    <li>99.99</li>
+                    <li>-45</li>
+                </ul>
+
+            </div>
+
+            <div class="theory-card glass reveal">
+
+                <h3>Boolean</h3>
+
+                <p>
+                    Booleans store only two values:
+                    true or false.
+                </p>
+
+                <ul>
+                    <li>true</li>
+                    <li>false</li>
+                    <li>Used in decisions</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+        <div class="theory-grid mt-3">
+
+            <div class="theory-card glass reveal">
+
+                <h3>Undefined</h3>
+
+                <p>
+                    A variable declared but not assigned a value
+                    has the type undefined.
+                </p>
+
+            </div>
+
+            <div class="theory-card glass reveal">
+
+                <h3>Null</h3>
+
+                <p>
+                    Null represents an intentionally empty value.
+                </p>
+
+            </div>
+
+            <div class="theory-card glass reveal">
+
+                <h3>Why It Matters</h3>
+
+                <p>
+                    Different data types behave differently and affect
+                    how your code works.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         VISUAL EXPLANATION
+    ========================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+            <h2>Visual Explanation</h2>
+            <p>Common JavaScript data types.</p>
+        </div>
+
+        <div class="visual-grid">
+
+            <div class="visual-card glass reveal">
+
+                <div class="visual-icon">
+                    📝
+                </div>
+
+                <h3>String</h3>
+
+                <p>
+                    Stores text values.
+                </p>
+
+            </div>
+
+            <div class="visual-card glass reveal">
+
+                <div class="visual-icon">
+                    🔢
+                </div>
+
+                <h3>Number</h3>
+
+                <p>
+                    Stores integers and decimals.
+                </p>
+
+            </div>
+
+            <div class="visual-card glass reveal">
+
+                <div class="visual-icon">
+                    ✅
+                </div>
+
+                <h3>Boolean</h3>
+
+                <p>
+                    Stores true or false.
+                </p>
+
+            </div>
+
+            <div class="visual-card glass reveal">
+
+                <div class="visual-icon">
+                    ❔
+                </div>
+
+                <h3>Undefined</h3>
+
+                <p>
+                    Value not yet assigned.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CODE EXAMPLES
+    ========================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+            <h2>Code Examples</h2>
+        </div>
+
+        <div class="code-section">
+
+            <div class="code-grid">
+
+                <div class="code-card glass">
+
+                    <div class="code-header">
+                        String Example
+                    </div>
+
+                    <div class="code-block">
+<pre><code>
+let name = "Parth";
+
+console.log(name);
+</code></pre>
+                    </div>
+
+                </div>
+
+                <div class="code-card glass">
+
+                    <div class="code-header">
+                        Number Example
+                    </div>
+
+                    <div class="code-block">
+<pre><code>
+let age = 20;
+
+console.log(age);
+</code></pre>
+                    </div>
+
+                </div>
+
+                <div class="code-card glass">
+
+                    <div class="code-header">
+                        Boolean Example
+                    </div>
+
+                    <div class="code-block">
+<pre><code>
+let isStudent = true;
+
+console.log(isStudent);
+</code></pre>
+                    </div>
+
+                </div>
+
+                <div class="code-card glass">
+
+                    <div class="code-header">
+                        Undefined Example
+                    </div>
+
+                    <div class="code-block">
+<pre><code>
+let city;
+
+console.log(city);
+</code></pre>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         INTERACTIVE TOOL
+    ========================== -->
+
+    <section id="practice" class="section">
+
+        <div class="section-title">
+
+            <h2>Data Type Detector</h2>
+
+            <p>
+                Enter a value and let JavaScript identify its type.
+            </p>
+
+        </div>
+
+        <div class="tool-card glass">
+
+            <h3>Try It Yourself</h3>
+
+            <p class="tool-description">
+                Examples: Hello, 100, true, null
+            </p>
+
+            <div class="tool-form">
+
+                <input
+                    type="text"
+                    id="datatypeInput"
+                    class="tool-input"
+                    placeholder="Enter a value">
+
+                <button
+                    id="datatypeBtn"
+                    class="tool-button">
+
+                    Detect Data Type
+
+                </button>
+
+            </div>
+
+            <div id="datatypeOutput"></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         REAL WORLD EXAMPLES
+    ========================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+            <h2>Real World Examples</h2>
+        </div>
+
+        <div class="real-grid">
+
+            <div class="real-card glass">
+
+                <h3>User Profiles</h3>
+
+                <p>
+                    Names are stored as strings while age is stored as numbers.
+                </p>
+
+            </div>
+
+            <div class="real-card glass">
+
+                <h3>Login Systems</h3>
+
+                <p>
+                    Logged-in status is stored using booleans.
+                </p>
+
+            </div>
+
+            <div class="real-card glass">
+
+                <h3>E-Commerce</h3>
+
+                <p>
+                    Product prices use numbers while descriptions use strings.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         MINI QUIZ
+    ========================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <h2>Mini Quiz</h2>
+
+            <p>
+                Test your knowledge of JavaScript data types.
+            </p>
+
+        </div>
+
+        <div id="quizContainer"></div>
+
+    </section>
+
+
+    <!-- =========================
+         NEXT LESSON
+    ========================== -->
+
+    <section class="section">
+
+        <div class="next-card glass">
+
+            <h2>
+                Ready for the Next Topic?
+            </h2>
+
+            <p>
+                Continue learning JavaScript operators and discover
+                how calculations and comparisons work.
+            </p>
+
+            <a
+                href="operators.html"
+                class="btn btn-primary">
+
+                Go To Operators →
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <h3>JavaScript Learning Hub</h3>
+
+            <p>
+                Learn JavaScript through interactive lessons,
+                practical tools, quizzes, and projects.
+            </p>
+
+            <div class="footer-links">
+
+                <a href="index.html">Home</a>
+                <a href="variables.html">Variables</a>
+                <a href="datatypes.html">Data Types</a>
+                <a href="operators.html">Operators</a>
+                <a href="conditionals.html">Conditionals</a>
+                <a href="loops.html">Loops</a>
+                <a href="functions.html">Functions</a>
+                <a href="final-quiz.html">Final Quiz</a>
+
+            </div>
+
+            <p class="copyright">
+                © 2026 JavaScript Learning Hub. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

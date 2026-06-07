@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variables | JavaScript Learning Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body data-quiz="variables">
+
+    <!-- Animated Background -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <header class="navbar glass">
+
+        <div class="logo">
+            JavaScript Learning Hub
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="variables.html">Variables</a>
+            <a href="datatypes.html">Data Types</a>
+            <a href="operators.html">Operators</a>
+            <a href="conditionals.html">Conditionals</a>
+            <a href="loops.html">Loops</a>
+            <a href="functions.html">Functions</a>
+            <a href="final-quiz.html">Final Quiz</a>
+        </nav>
+
+        <div class="nav-actions">
+            <span id="navProgress">0%</span>
+
+            <button
+                id="themeToggle"
+                class="btn btn-secondary">
+
+                🌙
+
+            </button>
+        </div>
+
+    </header>
+
+    <!-- =========================
+         HERO SECTION
+    ========================== -->
+
+    <section class="topic-hero">
+
+        <div class="topic-content reveal-left">
+
+            <span class="hero-badge">
+                JavaScript Fundamentals
+            </span>
+
+            <h1>
+                Understanding Variables
+            </h1>
+
+            <p>
+                Variables are containers used to store data in JavaScript.
+                They help developers save information and use it whenever
+                needed throughout a program.
+            </p>
+
+            <a href="#practice" class="btn btn-primary">
+                Try Interactive Tool
+            </a>
+
+        </div>
+
+        <div class="topic-illustration glass reveal-right">
+
+            <div class="topic-diagram">
+                let name = "John";
+            </div>
+
+            <h3>
+                Variables Store Data
+            </h3>
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+         THEORY SECTION
+    ========================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <h2>
+                What Are Variables?
+            </h2>
+
+            <p>
+                Variables allow JavaScript to store information for later use.
+            </p>
+
+        </div>
+
+        <div class="theory-grid">
+
+            <div class="theory-card glass reveal">
+
+                <h3>var</h3>
+
+                <p>
+                    The traditional way to declare variables.
+                    It can be re-declared and updated.
+                </p>
+
+            </div>
+
+            <div class="theory-card glass reveal">
+
+                <h3>let</h3>
+
+                <p>
+                    Modern variable declaration.
+                    It can be updated but not re-declared.
+                </p>
+
+            </div>
+
+            <div class="theory-card glass reveal">
+
+                <h3>const</h3>
+
+                <p>
+                    Used for values that should not change.
+                    Must be assigned when declared.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+         NAMING RULES
+    ========================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <h2>
+                Variable Naming Rules
+            </h2>
+
+        </div>
+
+        <div class="visual-grid">
+
+            <div class="visual-card glass">
+
+                <div class="visual-icon">✅</div>
+
+                <h3>
+                    Allowed
+                </h3>
+
+                <ul>
+                    <li>userName</li>
+                    <li>age</li>
+                    <li>totalPrice</li>
+                </ul>
+
+            </div>
+
+            <div class="visual-card glass">
+
+                <div class="visual-icon">❌</div>
+
+                <h3>
+                    Not Allowed
+                </h3>
+
+                <ul>
+                    <li>123name</li>
+                    <li>user-name</li>
+                    <li>let</li>
+                </ul>
+
+            </div>
+
+            <div class="visual-card glass">
+
+                <div class="visual-icon">💡</div>
+
+                <h3>
+                    Best Practice
+                </h3>
+
+                <p>
+                    Use meaningful names that describe
+                    the data being stored.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+         CODE EXAMPLES
+    ========================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <h2>
+                Code Examples
+            </h2>
+
+        </div>
+
+        <div class="code-grid">
+
+            <div class="code-card glass">
+
+                <div class="code-header">
+                    Using var
+                </div>
+
+                <div class="code-block">
+<pre><code>
+var city = "Delhi";
+
+console.log(city);
+</code></pre>
+                </div>
+
+            </div>
+
+            <div class="code-card glass">
+
+                <div class="code-header">
+                    Using let
+                </div>
+
+                <div class="code-block">
+<pre><code>
+let score = 50;
+
+score = 100;
+</code></pre>
+                </div>
+
+            </div>
+
+            <div class="code-card glass">
+
+                <div class="code-header">
+                    Using const
+                </div>
+
+                <div class="code-block">
+<pre><code>
+const pi = 3.14;
+
+console.log(pi);
+</code></pre>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+         INTERACTIVE TOOL
+    ========================== -->
+
+    <section
+        id="practice"
+        class="section">
+
+        <div class="section-title">
+
+            <h2>
+                Variable Creator
+            </h2>
+
+            <p>
+                Enter a variable name and store it.
+            </p>
+
+        </div>
+
+        <div class="tool-card glass">
+
+            <h3>
+                Create a Variable
+            </h3>
+
+            <p class="tool-description">
+                Enter any valid variable name.
+            </p>
+
+            <div class="tool-form">
+
+                <input
+                    type="text"
+                    id="variableInput"
+                    class="tool-input"
+                    placeholder="Enter variable name">
+
+                <button
+                    id="variableBtn"
+                    class="tool-button">
+
+                    Store Variable
+
+                </button>
+
+            </div>
+
+            <div id="variableOutput"></div>
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+         REAL WORLD EXAMPLES
+    ========================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <h2>
+                Real World Examples
+            </h2>
+
+        </div>
+
+        <div class="real-grid">
+
+            <div class="real-card glass">
+
+                <h3>
+                    User Names
+                </h3>
+
+                <p>
+                    Store a user's name after login.
+                </p>
+
+            </div>
+
+            <div class="real-card glass">
+
+                <h3>
+                    Shopping Cart
+                </h3>
+
+                <p>
+                    Store total price and item count.
+                </p>
+
+            </div>
+
+            <div class="real-card glass">
+
+                <h3>
+                    Games
+                </h3>
+
+                <p>
+                    Track score, level, and lives.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+         MINI QUIZ
+    ========================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <h2>
+                Mini Quiz
+            </h2>
+
+            <p>
+                Test your understanding of variables.
+            </p>
+
+        </div>
+
+        <div id="quizContainer"></div>
+
+    </section>
+
+    <!-- =========================
+         NEXT LESSON
+    ========================== -->
+
+    <section class="section">
+
+        <div class="next-card glass">
+
+            <h2>
+                Ready for the Next Topic?
+            </h2>
+
+            <p>
+                Continue learning JavaScript Data Types.
+            </p>
+
+            <a
+                href="datatypes.html"
+                class="btn btn-primary">
+
+                Go To Data Types →
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <h3>
+                JavaScript Learning Hub
+            </h3>
+
+            <p>
+                Learn JavaScript through interactive lessons,
+                practical tools, quizzes, and projects.
+            </p>
+
+            <div class="footer-links">
+
+                <a href="index.html">Home</a>
+                <a href="variables.html">Variables</a>
+                <a href="datatypes.html">Data Types</a>
+                <a href="operators.html">Operators</a>
+                <a href="conditionals.html">Conditionals</a>
+                <a href="loops.html">Loops</a>
+                <a href="functions.html">Functions</a>
+                <a href="final-quiz.html">Final Quiz</a>
+
+            </div>
+
+            <p class="copyright">
+                © 2026 JavaScript Learning Hub.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

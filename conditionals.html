@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conditionals | JavaScript Learning Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body data-quiz="conditionals">
+
+    <!-- Animated Background -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <header class="navbar glass">
+        <div class="logo">
+            JavaScript Learning Hub
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="variables.html">Variables</a>
+            <a href="datatypes.html">Data Types</a>
+            <a href="operators.html">Operators</a>
+            <a href="conditionals.html">Conditionals</a>
+            <a href="loops.html">Loops</a>
+            <a href="functions.html">Functions</a>
+            <a href="final-quiz.html">Final Quiz</a>
+        </nav>
+
+        <div class="nav-actions">
+            <span id="navProgress">0%</span>
+
+            <button
+                id="themeToggle"
+                class="btn btn-secondary">
+                🌙
+            </button>
+        </div>
+    </header>
+
+
+    <!-- =========================
+         HERO
+    ========================== -->
+
+    <section class="topic-hero">
+
+        <div class="topic-content reveal-left">
+
+            <span class="hero-badge">
+                JavaScript Fundamentals
+            </span>
+
+            <h1>
+                Understanding Conditionals
+            </h1>
+
+            <p>
+                Learn how JavaScript makes decisions using
+                <strong>if</strong>,
+                <strong>else</strong>, and
+                <strong>else if</strong>.
+                Conditionals allow your programs to react
+                differently depending on different situations.
+            </p>
+
+            <a href="#practice" class="btn btn-primary">
+                Try Interactive Tool
+            </a>
+
+        </div>
+
+        <div class="topic-illustration glass reveal-right">
+
+            <div class="topic-diagram">
+                IF ?
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         THEORY SECTION
+    ========================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+            <h2>What Are Conditionals?</h2>
+            <p>
+                Conditionals help programs make decisions.
+            </p>
+        </div>
+
+        <div class="theory-grid">
+
+            <div class="theory-card glass reveal">
+                <h3>if Statement</h3>
+
+                <p>
+                    Executes code only if a condition
+                    evaluates to true.
+                </p>
+
+                <ul>
+                    <li>Checks a condition</li>
+                    <li>Runs code when true</li>
+                    <li>Most commonly used</li>
+                </ul>
+            </div>
+
+            <div class="theory-card glass reveal">
+                <h3>else Statement</h3>
+
+                <p>
+                    Executes when the condition
+                    is false.
+                </p>
+
+                <ul>
+                    <li>Fallback option</li>
+                    <li>Handles alternate cases</li>
+                    <li>Improves program logic</li>
+                </ul>
+            </div>
+
+            <div class="theory-card glass reveal">
+                <h3>else if Statement</h3>
+
+                <p>
+                    Allows checking multiple
+                    conditions in sequence.
+                </p>
+
+                <ul>
+                    <li>Multiple decisions</li>
+                    <li>Improves flexibility</li>
+                    <li>Used in real applications</li>
+                </ul>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         VISUAL EXPLANATION
+    ========================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+            <h2>Visual Explanation</h2>
+            <p>How decision making works.</p>
+        </div>
+
+        <div class="visual-grid">
+
+            <div class="visual-card glass reveal">
+                <div class="visual-icon">
+                    ❓
+                </div>
+
+                <h3>Check Condition</h3>
+
+                <p>
+                    JavaScript evaluates whether a statement
+                    is true or false.
+                </p>
+            </div>
+
+            <div class="visual-card glass reveal">
+                <div class="visual-icon">
+                    ✅
+                </div>
+
+                <h3>True Path</h3>
+
+                <p>
+                    If true, the associated block executes.
+                </p>
+            </div>
+
+            <div class="visual-card glass reveal">
+                <div class="visual-icon">
+                    ❌
+                </div>
+
+                <h3>False Path</h3>
+
+                <p>
+                    Otherwise JavaScript follows the else block.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CODE EXAMPLES
+    ========================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+            <h2>Code Examples</h2>
+        </div>
+
+        <div class="code-section">
+
+            <div class="code-grid">
+
+                <div class="code-card glass reveal">
+
+                    <div class="code-header">
+                        Simple if Statement
+                    </div>
+
+                    <div class="code-block">
+<pre><code>
+let age = 20;
+
+if(age >= 18){
+    console.log("Eligible");
+}
+</code></pre>
+                    </div>
+
+                </div>
+
+                <div class="code-card glass reveal">
+
+                    <div class="code-header">
+                        if...else Example
+                    </div>
+
+                    <div class="code-block">
+<pre><code>
+let age = 15;
+
+if(age >= 18){
+    console.log("Eligible");
+}
+else{
+    console.log("Not Eligible");
+}
+</code></pre>
+                    </div>
+
+                </div>
+
+                <div class="code-card glass reveal">
+
+                    <div class="code-header">
+                        else if Example
+                    </div>
+
+                    <div class="code-block">
+<pre><code>
+let score = 85;
+
+if(score >= 90){
+    console.log("A");
+}
+else if(score >= 75){
+    console.log("B");
+}
+else{
+    console.log("C");
+}
+</code></pre>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         INTERACTIVE TOOL
+    ========================== -->
+
+    <section id="practice" class="section">
+
+        <div class="section-title">
+            <h2>Age Eligibility Checker</h2>
+            <p>
+                Use conditionals to determine eligibility.
+            </p>
+        </div>
+
+        <div class="tool-card glass reveal">
+
+            <h3>Check Eligibility</h3>
+
+            <p class="tool-description">
+                Enter your age below.
+            </p>
+
+            <div class="tool-form">
+
+                <input
+                    type="number"
+                    id="ageInput"
+                    class="tool-input"
+                    placeholder="Enter age">
+
+                <button
+                    id="ageBtn"
+                    class="tool-button">
+
+                    Check Eligibility
+
+                </button>
+
+            </div>
+
+            <div id="ageOutput"></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         REAL WORLD EXAMPLES
+    ========================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+            <h2>Real World Uses</h2>
+        </div>
+
+        <div class="real-grid">
+
+            <div class="real-card glass reveal">
+                <h3>Login Systems</h3>
+
+                <p>
+                    Check if username and password
+                    are correct.
+                </p>
+            </div>
+
+            <div class="real-card glass reveal">
+                <h3>Online Shopping</h3>
+
+                <p>
+                    Apply discounts if order value
+                    exceeds a threshold.
+                </p>
+            </div>
+
+            <div class="real-card glass reveal">
+                <h3>Game Development</h3>
+
+                <p>
+                    Trigger events when player
+                    reaches certain scores.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         MINI QUIZ
+    ========================== -->
+
+    <section class="section">
+
+        <div class="section-title">
+            <h2>Mini Quiz</h2>
+            <p>
+                Test your understanding of conditionals.
+            </p>
+        </div>
+
+        <div id="quizContainer"></div>
+
+    </section>
+
+
+    <!-- =========================
+         NEXT LESSON
+    ========================== -->
+
+    <section class="section">
+
+        <div class="next-card glass">
+
+            <h2>
+                Ready for the Next Topic?
+            </h2>
+
+            <p>
+                Continue your JavaScript journey by
+                learning loops.
+            </p>
+
+            <a
+                href="loops.html"
+                class="btn btn-primary">
+
+                Go To Loops →
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <h3>
+                JavaScript Learning Hub
+            </h3>
+
+            <p>
+                Learn JavaScript fundamentals through
+                interactive lessons, tools, quizzes,
+                and assessments.
+            </p>
+
+            <div class="footer-links">
+
+                <a href="index.html">Home</a>
+                <a href="variables.html">Variables</a>
+                <a href="datatypes.html">Data Types</a>
+                <a href="operators.html">Operators</a>
+                <a href="conditionals.html">Conditionals</a>
+                <a href="loops.html">Loops</a>
+                <a href="functions.html">Functions</a>
+                <a href="final-quiz.html">Final Quiz</a>
+
+            </div>
+
+            <p class="copyright">
+                © 2026 JavaScript Learning Hub.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
